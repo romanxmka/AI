@@ -1,0 +1,2001 @@
+loan_id,country,gender,loan_amount,nonpayment,sector,status,desc_length
+1,Dominican Republic,F,750,partner,Retail,0,173
+2,Ecuador,F,1075,lender,Food,1,125
+3,Ecuador,M,1050,lender,Food,1,199
+4,Kenya,M,500,partner,Services,0,137
+5,Ecuador,M,1100,lender,Retail,1,170
+6,Ecuador,F,450,partner,Retail,0,193
+7,Kenya,F,450,lender,Arts,1,161
+8,Ecuador,F,850,partner,Retail,0,191
+9,Kenya,F,1000,partner,Retail,0,181
+10,Dominican Republic,F,475,partner,Services,0,117
+11,Ecuador,F,1200,lender,Clothing,1,125
+12,Ecuador,F,725,partner,Retail,0,158
+13,Kenya,M,4850,lender,Services,0,264
+14,Ecuador,F,250,partner,Food,0,159
+15,Kenya,F,700,lender,Clothing,1,237
+16,Kenya,F,750,partner,Food,1,480
+17,Ecuador,F,600,partner,Retail,0,217
+18,Dominican Republic,F,375,partner,Food,0,84
+19,Ecuador,M,475,partner,Manufacturing,0,201
+20,Kenya,M,300,partner,Retail,0,101
+21,Dominican Republic,F,375,partner,Food,0,97
+22,Ecuador,F,950,lender,Retail,1,226
+23,Ecuador,F,600,partner,Retail,0,186
+24,Ecuador,F,650,partner,Retail,0,214
+25,Ecuador,F,950,partner,Retail,0,192
+26,Ecuador,M,375,partner,Manufacturing,0,93
+27,Kenya,F,500,lender,Food,1,121
+28,Ecuador,M,1200,lender,Agriculture,0,772
+29,Ecuador,M,950,lender,Retail,1,106
+30,Kenya,M,500,partner,Construction,1,214
+31,Kenya,F,175,partner,Retail,0,102
+32,Kenya,F,450,lender,Retail,1,111
+33,Kenya,F,600,lender,Retail,1,161
+34,Kenya,M,800,lender,Food,1,222
+35,Kenya,M,1050,lender,Manufacturing,1,204
+36,Ecuador,M,300,partner,Retail,0,191
+37,Ecuador,F,950,lender,Services,0,194
+38,Dominican Republic,F,375,partner,Food,0,145
+39,Ecuador,F,1075,lender,Food,1,131
+40,Kenya,M,275,partner,Services,0,177
+41,Ecuador,F,1200,lender,Retail,1,245
+42,Kenya,F,900,lender,Food,1,124
+43,Kenya,F,750,lender,Agriculture,1,138
+44,Dominican Republic,F,300,partner,Food,1,81
+45,Ecuador,F,675,lender,Retail,1,155
+46,Kenya,F,750,lender,Food,1,201
+47,Kenya,F,250,partner,Retail,0,144
+48,Ecuador,F,850,lender,Food,1,135
+49,Ecuador,F,475,partner,Retail,0,196
+50,Ecuador,F,425,lender,Food,1,291
+51,Kenya,F,75,partner,Food,0,112
+52,Ecuador,M,550,lender,Agriculture,0,253
+53,Dominican Republic,F,125,partner,Food,0,85
+54,Kenya,F,500,partner,Clothing,0,111
+55,Dominican Republic,F,300,partner,Clothing,0,107
+56,Ecuador,M,1025,lender,Food,1,133
+57,Ecuador,F,300,partner,Retail,0,198
+58,Kenya,M,175,lender,Construction,1,239
+59,Kenya,F,400,lender,Food,1,219
+60,Kenya,F,450,lender,Agriculture,1,226
+61,Kenya,F,750,lender,Manufacturing,1,120
+62,Kenya,F,825,partner,Clothing,1,298
+63,Kenya,F,175,lender,Food,1,378
+64,Dominican Republic,F,250,partner,Food,0,137
+65,Dominican Republic,F,200,partner,Clothing,0,102
+66,Ecuador,M,650,partner,Construction,0,225
+67,Ecuador,F,800,lender,Food,1,146
+68,Ecuador,F,550,lender,Clothing,1,89
+69,Ecuador,M,675,lender,Food,1,107
+70,Dominican Republic,F,300,partner,Food,0,111
+71,Ecuador,M,400,lender,Food,1,153
+72,Kenya,F,75,partner,Food,0,118
+73,Dominican Republic,F,1250,partner,Retail,1,253
+74,Dominican Republic,F,375,partner,Food,0,95
+75,Ecuador,M,1125,partner,Food,0,138
+76,Dominican Republic,F,1000,partner,Services,0,175
+77,Dominican Republic,F,1075,partner,Food,0,83
+78,Ecuador,M,1200,lender,Food,1,230
+79,Ecuador,F,375,partner,Retail,0,98
+80,Dominican Republic,F,1600,lender,Food,0,202
+81,Dominican Republic,F,450,partner,Food,0,130
+82,Ecuador,M,400,partner,Retail,0,138
+83,Ecuador,M,400,partner,Food,0,169
+84,Ecuador,F,1075,lender,Retail,1,191
+85,Ecuador,F,600,partner,Retail,0,169
+86,Ecuador,M,1200,lender,Agriculture,0,772
+87,Kenya,F,1000,lender,Food,1,156
+88,Kenya,M,25,partner,Services,0,74
+89,Dominican Republic,F,600,partner,Food,0,154
+90,Ecuador,F,1200,lender,Retail,1,197
+91,Ecuador,M,600,partner,Manufacturing,0,339
+92,Dominican Republic,F,1300,partner,Services,0,243
+93,Ecuador,F,475,partner,Retail,0,215
+94,Dominican Republic,F,550,partner,Food,1,117
+95,Kenya,M,400,lender,Retail,1,190
+96,Dominican Republic,F,750,partner,Clothing,0,151
+97,Kenya,F,1000,lender,Clothing,1,209
+98,Ecuador,M,925,partner,Retail,0,175
+99,Dominican Republic,F,550,lender,Clothing,1,177
+100,Dominican Republic,F,750,partner,Retail,0,198
+101,Dominican Republic,F,475,partner,Food,0,127
+102,Kenya,F,500,lender,Food,1,216
+103,Kenya,M,700,partner,Agriculture,0,174
+104,Ecuador,F,275,partner,Services,0,211
+105,Dominican Republic,F,1250,partner,Retail,1,228
+106,Dominican Republic,F,375,partner,Wholesale,0,91
+107,Kenya,F,450,partner,Food,0,129
+108,Ecuador,F,850,lender,Services,1,213
+109,Ecuador,F,425,partner,Food,0,163
+110,Ecuador,M,1175,partner,Retail,0,279
+111,Dominican Republic,F,1000,partner,Food,0,188
+112,Ecuador,M,650,lender,Retail,1,139
+113,Kenya,F,150,lender,Agriculture,1,99
+114,Kenya,M,225,partner,Services,0,110
+115,Dominican Republic,F,400,partner,Clothing,1,132
+116,Kenya,F,950,lender,Clothing,1,219
+117,Ecuador,F,600,partner,Retail,0,258
+118,Kenya,M,1500,lender,Agriculture,1,386
+119,Kenya,F,1200,lender,Agriculture,1,261
+120,Ecuador,F,1050,lender,Food,1,90
+121,Dominican Republic,F,875,partner,Retail,1,180
+122,Kenya,F,600,lender,Agriculture,1,104
+123,Dominican Republic,F,600,partner,Services,0,83
+124,Dominican Republic,F,625,partner,Education,0,129
+125,Kenya,F,250,partner,Food,0,42
+126,Dominican Republic,F,325,partner,Retail,0,94
+127,Ecuador,F,475,partner,Clothing,0,187
+128,Kenya,F,450,lender,Housing,1,221
+129,Kenya,F,450,partner,Retail,0,84
+130,Kenya,F,700,lender,Food,1,131
+131,Kenya,M,175,lender,Retail,1,141
+132,Kenya,F,450,lender,Food,1,101
+133,Dominican Republic,F,750,partner,Food,0,252
+134,Ecuador,M,1200,lender,Agriculture,0,125
+135,Kenya,F,700,lender,Agriculture,1,205
+136,Dominican Republic,F,450,partner,Clothing,1,67
+137,Ecuador,F,675,lender,Retail,0,110
+138,Kenya,M,250,lender,Food,1,38
+139,Dominican Republic,F,2550,partner,Food,0,184
+140,Kenya,F,500,lender,Agriculture,1,220
+141,Dominican Republic,F,600,partner,Food,0,89
+142,Kenya,F,300,partner,Food,0,104
+143,Kenya,F,2000,partner,Health,0,61
+144,Kenya,M,450,partner,Agriculture,0,177
+145,Ecuador,F,600,partner,Food,0,178
+146,Kenya,F,675,partner,Retail,0,151
+147,Dominican Republic,F,300,partner,Clothing,0,113
+148,Ecuador,F,900,partner,Retail,0,111
+149,Dominican Republic,F,375,partner,Services,0,110
+150,Ecuador,M,675,lender,Agriculture,0,166
+151,Kenya,M,400,partner,Agriculture,0,110
+152,Dominican Republic,F,1500,lender,Retail,1,207
+153,Ecuador,M,675,partner,Food,0,156
+154,Kenya,M,300,partner,Retail,0,141
+155,Kenya,F,1000,lender,Services,1,169
+156,Dominican Republic,M,1625,lender,Retail,0,171
+157,Ecuador,M,1200,lender,Agriculture,0,783
+158,Kenya,F,4000,lender,Clothing,0,283
+159,Dominican Republic,F,300,partner,Retail,0,142
+160,Dominican Republic,F,325,partner,Food,1,102
+161,Dominican Republic,F,300,partner,Food,1,127
+162,Dominican Republic,F,1300,partner,Clothing,0,203
+163,Kenya,F,300,partner,Retail,0,153
+164,Ecuador,F,550,lender,Food,1,64
+165,Ecuador,F,725,partner,Clothing,0,124
+166,Kenya,F,150,lender,Retail,1,131
+167,Dominican Republic,F,250,partner,Clothing,1,139
+168,Kenya,F,300,partner,Food,0,112
+169,Dominican Republic,F,375,partner,Wholesale,0,202
+170,Kenya,F,450,lender,Agriculture,1,146
+171,Kenya,M,1150,lender,Clothing,0,196
+172,Ecuador,M,1200,lender,Retail,1,197
+173,Kenya,F,800,lender,Agriculture,1,158
+174,Kenya,F,300,lender,Agriculture,1,170
+175,Kenya,F,650,lender,Food,1,167
+176,Dominican Republic,F,150,partner,Clothing,1,144
+177,Dominican Republic,F,300,partner,Retail,0,143
+178,Ecuador,F,1175,partner,Food,0,160
+179,Dominican Republic,F,250,partner,Food,1,96
+180,Dominican Republic,F,1600,lender,Agriculture,1,239
+181,Kenya,F,300,lender,Retail,1,93
+182,Kenya,F,75,lender,Agriculture,1,117
+183,Ecuador,F,275,partner,Food,0,112
+184,Ecuador,F,600,partner,Services,0,175
+185,Kenya,F,750,partner,Food,0,305
+186,Kenya,F,600,lender,Agriculture,1,135
+187,Ecuador,M,475,partner,Services,0,174
+188,Ecuador,M,1050,partner,Services,0,201
+189,Kenya,F,1200,lender,Clothing,1,147
+190,Ecuador,M,1200,lender,Agriculture,0,811
+191,Ecuador,F,600,partner,Retail,0,156
+192,Dominican Republic,F,300,partner,Clothing,0,134
+193,Ecuador,F,475,partner,Clothing,0,146
+194,Kenya,F,150,lender,Retail,1,141
+195,Dominican Republic,F,450,partner,Food,1,119
+196,Dominican Republic,F,2250,partner,Clothing,0,193
+197,Ecuador,M,700,lender,Manufacturing,1,145
+198,Ecuador,M,1075,lender,Food,1,111
+199,Kenya,F,150,partner,Food,0,121
+200,Dominican Republic,F,375,partner,Food,0,107
+201,Dominican Republic,F,300,partner,Retail,0,106
+202,Dominican Republic,F,1775,lender,Retail,0,154
+203,Kenya,F,150,lender,Food,1,140
+204,Kenya,F,750,lender,Clothing,1,203
+205,Dominican Republic,F,350,partner,Services,1,86
+206,Kenya,M,1100,partner,Retail,1,271
+207,Kenya,F,125,lender,Food,1,204
+208,Kenya,F,950,lender,Retail,1,153
+209,Kenya,F,225,lender,Agriculture,1,254
+210,Dominican Republic,F,1400,partner,Food,0,139
+211,Ecuador,F,1175,partner,Food,0,256
+212,Kenya,M,150,partner,Food,0,45
+213,Kenya,M,500,lender,Agriculture,1,106
+214,Kenya,F,125,lender,Agriculture,1,128
+215,Kenya,F,450,lender,Arts,1,163
+216,Ecuador,F,1075,lender,Retail,1,134
+217,Kenya,F,1200,lender,Food,1,206
+218,Kenya,F,150,lender,Food,1,253
+219,Dominican Republic,F,150,partner,Food,1,157
+220,Ecuador,M,400,lender,Retail,1,130
+221,Dominican Republic,F,500,partner,Services,0,184
+222,Kenya,M,200,partner,Clothing,0,42
+223,Kenya,M,400,lender,Clothing,1,161
+224,Ecuador,M,825,lender,Food,1,116
+225,Dominican Republic,F,225,partner,Food,0,86
+226,Dominican Republic,F,475,partner,Food,0,112
+227,Kenya,M,600,lender,Retail,1,155
+228,Kenya,F,250,lender,Retail,1,325
+229,Dominican Republic,F,2850,partner,Retail,0,273
+230,Kenya,M,1200,lender,Services,1,213
+231,Kenya,F,300,lender,Agriculture,1,177
+232,Kenya,F,800,partner,Clothing,0,92
+233,Dominican Republic,F,1125,lender,Food,0,211
+234,Dominican Republic,F,450,partner,Retail,0,125
+235,Ecuador,M,1200,lender,Agriculture,1,207
+236,Dominican Republic,F,150,partner,Clothing,0,135
+237,Ecuador,F,825,partner,Food,0,136
+238,Ecuador,F,375,partner,Food,0,194
+239,Ecuador,F,300,lender,Retail,1,115
+240,Ecuador,F,925,lender,Retail,1,245
+241,Kenya,F,300,partner,Services,0,146
+242,Kenya,F,900,lender,Agriculture,1,170
+243,Dominican Republic,F,150,partner,Food,0,91
+244,Kenya,M,500,lender,Food,1,151
+245,Kenya,F,150,partner,Food,0,112
+246,Dominican Republic,F,375,partner,Food,0,216
+247,Kenya,M,650,lender,Food,1,105
+248,Ecuador,F,575,lender,Retail,1,193
+249,Dominican Republic,F,1850,partner,Clothing,0,140
+250,Ecuador,M,925,lender,Food,1,198
+251,Kenya,F,300,lender,Food,1,96
+252,Ecuador,F,550,lender,Food,1,111
+253,Dominican Republic,F,725,partner,Retail,0,185
+254,Kenya,M,750,lender,Agriculture,1,309
+255,Kenya,F,300,lender,Agriculture,1,116
+256,Ecuador,F,525,lender,Food,1,200
+257,Kenya,M,450,lender,Agriculture,1,166
+258,Kenya,M,800,lender,Retail,1,190
+259,Ecuador,M,550,lender,Agriculture,0,794
+260,Ecuador,F,1075,lender,Services,1,222
+261,Dominican Republic,F,3200,partner,Clothing,0,265
+262,Ecuador,F,700,lender,Retail,1,114
+263,Kenya,F,850,partner,Agriculture,1,193
+264,Dominican Republic,F,3975,partner,Services,0,232
+265,Ecuador,M,1075,lender,Food,1,183
+266,Dominican Republic,F,3875,partner,Clothing,0,117
+267,Dominican Republic,F,1100,lender,Clothing,1,203
+268,Kenya,F,150,partner,Agriculture,0,154
+269,Kenya,F,1200,lender,Housing,1,174
+270,Ecuador,M,275,partner,Food,0,176
+271,Kenya,F,150,lender,Agriculture,1,98
+272,Kenya,F,150,partner,Services,0,229
+273,Kenya,F,1400,lender,Retail,1,191
+274,Ecuador,F,825,lender,Food,1,226
+275,Dominican Republic,F,450,partner,Clothing,0,177
+276,Kenya,M,1200,lender,Agriculture,1,187
+277,Dominican Republic,F,475,partner,Services,1,101
+278,Ecuador,F,600,partner,Clothing,0,143
+279,Ecuador,M,950,lender,Agriculture,0,120
+280,Kenya,F,150,partner,Food,0,223
+281,Dominican Republic,F,225,partner,Clothing,0,88
+282,Ecuador,F,850,lender,Retail,1,263
+283,Kenya,F,150,lender,Food,1,88
+284,Ecuador,F,600,partner,Food,0,211
+285,Ecuador,F,1200,lender,Services,1,104
+286,Dominican Republic,F,450,partner,Services,1,90
+287,Kenya,M,500,lender,Retail,1,169
+288,Ecuador,F,350,lender,Food,1,142
+289,Kenya,F,450,lender,Agriculture,1,126
+290,Kenya,F,150,lender,Agriculture,1,208
+291,Kenya,F,275,lender,Food,1,174
+292,Kenya,F,1200,lender,Agriculture,1,243
+293,Dominican Republic,F,375,partner,Services,0,104
+294,Kenya,M,1675,partner,Retail,0,386
+295,Kenya,F,300,lender,Housing,1,177
+296,Kenya,F,225,partner,Food,0,153
+297,Dominican Republic,F,2000,partner,Clothing,0,135
+298,Kenya,M,375,lender,Clothing,1,204
+299,Kenya,M,1200,partner,Health,0,253
+300,Dominican Republic,F,875,partner,Food,0,202
+301,Dominican Republic,F,325,partner,Retail,0,150
+302,Dominican Republic,F,1050,lender,Retail,0,196
+303,Kenya,F,750,lender,Construction,1,107
+304,Kenya,F,300,partner,Agriculture,0,107
+305,Ecuador,M,1200,lender,Agriculture,0,771
+306,Ecuador,M,475,partner,Manufacturing,0,226
+307,Kenya,F,1100,lender,Retail,1,159
+308,Kenya,F,150,partner,Food,0,130
+309,Kenya,F,1200,lender,Clothing,1,199
+310,Kenya,M,825,lender,Food,1,208
+311,Dominican Republic,F,750,partner,Retail,0,143
+312,Dominican Republic,F,750,partner,Clothing,0,179
+313,Kenya,F,650,lender,Retail,1,230
+314,Kenya,F,300,lender,Agriculture,1,196
+315,Kenya,M,250,lender,Food,1,117
+316,Kenya,F,1300,lender,Retail,1,228
+317,Dominican Republic,F,150,partner,Retail,1,83
+318,Kenya,M,3550,lender,Retail,0,178
+319,Ecuador,M,950,lender,Agriculture,1,1050
+320,Dominican Republic,F,5000,partner,Wholesale,0,271
+321,Ecuador,F,825,lender,Food,1,153
+322,Dominican Republic,F,800,partner,Services,0,154
+323,Dominican Republic,M,1025,partner,Clothing,0,178
+324,Dominican Republic,F,200,partner,Services,0,75
+325,Ecuador,F,900,lender,Retail,0,179
+326,Kenya,F,275,lender,Food,1,31
+327,Kenya,M,500,lender,Clothing,1,96
+328,Dominican Republic,F,750,partner,Retail,0,170
+329,Dominican Republic,F,1250,lender,Clothing,0,184
+330,Dominican Republic,F,750,partner,Clothing,0,191
+331,Ecuador,M,950,lender,Services,1,218
+332,Kenya,M,700,partner,Clothing,0,164
+333,Kenya,F,150,lender,Agriculture,1,108
+334,Kenya,F,1200,lender,Services,1,154
+335,Kenya,F,900,lender,Agriculture,1,164
+336,Ecuador,M,650,lender,Retail,1,145
+337,Kenya,F,600,lender,Clothing,1,159
+338,Dominican Republic,F,2050,partner,Retail,0,124
+339,Ecuador,F,375,partner,Services,0,185
+340,Kenya,M,350,lender,Retail,1,47
+341,Ecuador,F,650,partner,Health,0,181
+342,Kenya,F,300,lender,Retail,1,181
+343,Ecuador,M,475,partner,Services,0,118
+344,Dominican Republic,F,425,lender,Clothing,1,138
+345,Ecuador,F,1200,lender,Retail,1,178
+346,Dominican Republic,M,1875,partner,Agriculture,0,158
+347,Dominican Republic,F,925,lender,Clothing,0,141
+348,Ecuador,F,375,partner,Retail,0,163
+349,Dominican Republic,F,825,partner,Food,0,235
+350,Dominican Republic,F,300,partner,Food,0,100
+351,Ecuador,M,3425,partner,Agriculture,0,397
+352,Dominican Republic,F,300,partner,Food,1,110
+353,Dominican Republic,F,725,lender,Clothing,0,158
+354,Dominican Republic,F,450,partner,Services,1,118
+355,Dominican Republic,F,275,partner,Food,0,147
+356,Kenya,F,675,lender,Arts,1,193
+357,Dominican Republic,F,1200,partner,Food,0,331
+358,Kenya,F,750,lender,Construction,1,147
+359,Dominican Republic,F,300,partner,Retail,0,115
+360,Kenya,M,3475,lender,Food,0,188
+361,Dominican Republic,F,250,partner,Clothing,0,122
+362,Ecuador,F,650,partner,Retail,0,160
+363,Dominican Republic,F,1425,partner,Food,1,174
+364,Dominican Republic,F,300,partner,Services,1,122
+365,Dominican Republic,F,350,partner,Retail,1,94
+366,Ecuador,F,475,partner,Services,0,132
+367,Kenya,F,300,lender,Arts,1,129
+368,Ecuador,M,550,lender,Retail,1,115
+369,Kenya,M,25,partner,Food,0,46
+370,Kenya,F,500,lender,Clothing,1,44
+371,Kenya,F,200,partner,Retail,0,49
+372,Kenya,F,600,lender,Agriculture,1,143
+373,Ecuador,M,375,partner,Retail,0,178
+374,Ecuador,F,700,partner,Retail,0,187
+375,Dominican Republic,F,600,partner,Clothing,0,185
+376,Kenya,F,1200,lender,Clothing,1,381
+377,Ecuador,F,600,partner,Retail,0,175
+378,Dominican Republic,F,250,partner,Clothing,0,126
+379,Dominican Republic,F,100,partner,Clothing,0,84
+380,Dominican Republic,F,150,partner,Food,0,120
+381,Kenya,F,150,partner,Food,0,40
+382,Kenya,F,450,partner,Food,0,200
+383,Dominican Republic,F,300,partner,Health,0,150
+384,Dominican Republic,F,150,partner,Services,0,115
+385,Kenya,F,300,lender,Agriculture,1,195
+386,Kenya,F,450,partner,Retail,0,181
+387,Dominican Republic,F,1475,partner,Health,1,199
+388,Kenya,F,300,lender,Food,1,287
+389,Dominican Republic,F,1150,lender,Clothing,0,209
+390,Kenya,M,75,partner,Food,0,113
+391,Kenya,F,100,lender,Retail,1,191
+392,Dominican Republic,F,300,lender,Food,1,122
+393,Kenya,M,150,partner,Retail,0,91
+394,Ecuador,M,675,lender,Agriculture,0,1052
+395,Ecuador,F,400,partner,Clothing,0,146
+396,Dominican Republic,F,1150,lender,Food,1,224
+397,Kenya,F,225,partner,Agriculture,0,124
+398,Kenya,F,175,lender,Clothing,1,155
+399,Dominican Republic,F,300,partner,Transportation,0,103
+400,Dominican Republic,F,750,lender,Retail,0,192
+401,Ecuador,F,850,lender,Services,1,125
+402,Ecuador,F,550,partner,Agriculture,0,1019
+403,Dominican Republic,F,925,lender,Retail,0,252
+404,Kenya,F,150,partner,Retail,0,102
+405,Kenya,F,1200,lender,Services,1,221
+406,Dominican Republic,F,450,partner,Food,0,88
+407,Kenya,F,450,lender,Clothing,1,37
+408,Kenya,F,400,lender,Food,1,33
+409,Ecuador,M,1200,lender,Retail,1,137
+410,Kenya,F,75,partner,Agriculture,0,127
+411,Kenya,F,900,lender,Food,1,219
+412,Kenya,F,150,partner,Health,0,164
+413,Dominican Republic,F,725,lender,Retail,1,236
+414,Kenya,F,1200,partner,Health,0,153
+415,Dominican Republic,F,450,partner,Food,0,92
+416,Kenya,F,250,partner,Services,0,35
+417,Kenya,M,200,partner,Clothing,0,45
+418,Dominican Republic,F,325,partner,Retail,0,102
+419,Kenya,M,150,partner,Retail,0,34
+420,Kenya,F,75,lender,Food,1,166
+421,Kenya,F,300,partner,Food,0,111
+422,Ecuador,M,600,partner,Construction,0,230
+423,Dominican Republic,F,200,partner,Retail,1,117
+424,Dominican Republic,F,2150,lender,Clothing,0,229
+425,Ecuador,M,1200,lender,Clothing,1,149
+426,Kenya,F,650,partner,Retail,0,147
+427,Kenya,M,175,partner,Services,0,23
+428,Dominican Republic,F,450,partner,Food,1,153
+429,Kenya,M,500,lender,Food,1,137
+430,Kenya,F,900,lender,Agriculture,1,163
+431,Kenya,M,150,partner,Clothing,0,16
+432,Dominican Republic,F,275,partner,Clothing,0,119
+433,Dominican Republic,F,1450,partner,Clothing,0,176
+434,Dominican Republic,F,750,partner,Retail,0,220
+435,Dominican Republic,F,375,partner,Food,0,107
+436,Ecuador,M,1200,lender,Agriculture,0,763
+437,Ecuador,M,400,lender,Food,1,168
+438,Ecuador,M,375,partner,Food,0,146
+439,Kenya,F,600,lender,Agriculture,1,94
+440,Ecuador,M,1200,lender,Services,1,160
+441,Ecuador,M,375,partner,Services,0,125
+442,Kenya,F,600,lender,Clothing,1,256
+443,Dominican Republic,F,550,partner,Food,1,94
+444,Ecuador,M,950,lender,Clothing,1,243
+445,Dominican Republic,F,1300,lender,Food,1,183
+446,Ecuador,F,400,partner,Food,0,78
+447,Kenya,F,1200,lender,Retail,1,200
+448,Kenya,F,1000,lender,Services,1,218
+449,Ecuador,M,525,partner,Clothing,0,267
+450,Ecuador,F,375,partner,Food,0,151
+451,Ecuador,M,475,partner,Food,0,295
+452,Ecuador,F,475,partner,Food,0,171
+453,Kenya,M,1000,lender,Services,1,187
+454,Kenya,F,300,partner,Services,0,87
+455,Kenya,F,1000,partner,Food,1,504
+456,Ecuador,F,275,partner,Food,0,107
+457,Dominican Republic,F,1425,partner,Food,0,139
+458,Ecuador,F,625,partner,Retail,0,210
+459,Ecuador,M,925,lender,Arts,1,205
+460,Kenya,M,875,lender,Manufacturing,1,31
+461,Dominican Republic,F,375,partner,Food,0,87
+462,Kenya,M,250,lender,Construction,1,37
+463,Ecuador,F,650,partner,Health,0,145
+464,Ecuador,F,1200,lender,Clothing,1,186
+465,Kenya,F,150,lender,Agriculture,1,157
+466,Ecuador,M,650,partner,Retail,0,141
+467,Kenya,F,300,lender,Services,1,111
+468,Kenya,F,550,lender,Food,1,254
+469,Kenya,F,900,lender,Food,1,173
+470,Kenya,F,150,lender,Agriculture,1,176
+471,Kenya,M,1100,lender,Food,1,219
+472,Kenya,F,300,partner,Food,0,141
+473,Ecuador,F,475,partner,Manufacturing,0,183
+474,Kenya,M,650,lender,Clothing,1,164
+475,Dominican Republic,F,900,partner,Clothing,0,140
+476,Ecuador,F,1200,lender,Services,1,90
+477,Dominican Republic,F,200,partner,Health,1,107
+478,Dominican Republic,F,800,partner,Food,0,122
+479,Dominican Republic,F,2125,partner,Clothing,0,138
+480,Dominican Republic,F,825,lender,Retail,0,174
+481,Ecuador,F,900,partner,Health,0,190
+482,Kenya,F,225,lender,Retail,1,159
+483,Kenya,M,1200,partner,Health,0,118
+484,Dominican Republic,F,3000,lender,Food,0,263
+485,Kenya,F,375,partner,Arts,1,240
+486,Kenya,F,150,lender,Agriculture,1,157
+487,Dominican Republic,F,1300,lender,Clothing,1,208
+488,Ecuador,M,925,partner,Services,0,124
+489,Ecuador,F,800,partner,Retail,0,150
+490,Dominican Republic,F,1200,partner,Retail,0,276
+491,Kenya,F,300,lender,Retail,1,220
+492,Dominican Republic,F,1700,partner,Food,0,144
+493,Kenya,M,1000,lender,Services,1,176
+494,Dominican Republic,F,950,partner,Retail,1,169
+495,Dominican Republic,F,1775,partner,Clothing,0,148
+496,Dominican Republic,F,150,partner,Retail,1,132
+497,Dominican Republic,F,1225,partner,Food,0,240
+498,Dominican Republic,F,300,partner,Clothing,1,101
+499,Ecuador,F,825,partner,Food,0,317
+500,Kenya,M,450,partner,Retail,0,132
+501,Dominican Republic,F,250,partner,Clothing,1,137
+502,Ecuador,F,400,partner,Retail,0,174
+503,Kenya,F,175,lender,Food,1,155
+504,Dominican Republic,F,2250,lender,Clothing,0,318
+505,Kenya,M,400,lender,Services,1,182
+506,Kenya,M,325,partner,Services,0,308
+507,Dominican Republic,F,1025,partner,Agriculture,1,225
+508,Kenya,F,450,partner,Agriculture,0,98
+509,Kenya,F,750,lender,Agriculture,1,178
+510,Ecuador,F,375,partner,Clothing,0,151
+511,Dominican Republic,F,1125,lender,Food,0,388
+512,Kenya,F,4700,lender,Clothing,0,351
+513,Dominican Republic,F,300,partner,Services,0,194
+514,Dominican Republic,F,1275,partner,Food,1,185
+515,Kenya,F,150,lender,Services,1,271
+516,Ecuador,F,1200,partner,Retail,0,151
+517,Ecuador,F,1200,lender,Services,1,162
+518,Dominican Republic,F,300,partner,Education,0,150
+519,Ecuador,F,375,partner,Clothing,0,166
+520,Ecuador,F,1200,lender,Food,1,174
+521,Kenya,F,150,lender,Agriculture,1,130
+522,Dominican Republic,F,425,partner,Retail,0,96
+523,Kenya,M,525,partner,Services,0,300
+524,Kenya,F,275,partner,Services,1,244
+525,Dominican Republic,F,1300,partner,Food,0,309
+526,Kenya,F,750,lender,Agriculture,1,160
+527,Dominican Republic,F,300,partner,Food,0,163
+528,Dominican Republic,F,1225,partner,Education,0,216
+529,Dominican Republic,F,275,partner,Food,0,348
+530,Kenya,F,150,lender,Agriculture,1,139
+531,Kenya,F,1000,lender,Retail,1,230
+532,Dominican Republic,F,225,partner,Manufacturing,0,118
+533,Dominican Republic,F,750,partner,Food,0,229
+534,Ecuador,M,1050,lender,Services,1,176
+535,Dominican Republic,F,300,partner,Retail,1,102
+536,Dominican Republic,F,425,partner,Food,1,106
+537,Kenya,F,1000,lender,Food,1,169
+538,Kenya,M,975,partner,Entertainment,1,390
+539,Kenya,F,150,lender,Agriculture,1,151
+540,Dominican Republic,F,1275,partner,Food,1,160
+541,Kenya,M,825,lender,Transportation,1,146
+542,Kenya,M,900,lender,Agriculture,1,144
+543,Ecuador,F,675,lender,Services,1,111
+544,Dominican Republic,F,250,partner,Manufacturing,0,181
+545,Kenya,M,300,partner,Agriculture,0,82
+546,Kenya,M,575,lender,Construction,1,224
+547,Kenya,F,175,lender,Services,1,57
+548,Kenya,F,225,lender,Services,1,276
+549,Ecuador,F,375,partner,Clothing,0,262
+550,Kenya,F,600,lender,Retail,1,90
+551,Dominican Republic,F,825,partner,Food,1,199
+552,Dominican Republic,F,600,partner,Retail,1,124
+553,Dominican Republic,F,600,partner,Services,0,120
+554,Dominican Republic,F,375,partner,Retail,0,396
+555,Kenya,F,300,lender,Clothing,1,106
+556,Dominican Republic,F,925,lender,Food,0,193
+557,Kenya,F,900,lender,Agriculture,1,232
+558,Ecuador,F,800,partner,Food,0,123
+559,Kenya,F,525,lender,Agriculture,1,184
+560,Dominican Republic,F,200,partner,Clothing,0,123
+561,Kenya,M,1150,lender,Agriculture,1,231
+562,Kenya,F,300,lender,Arts,1,96
+563,Dominican Republic,F,3150,partner,Clothing,0,86
+564,Kenya,M,1200,partner,Health,0,165
+565,Dominican Republic,F,1125,partner,Services,0,177
+566,Ecuador,F,1200,lender,Food,1,311
+567,Kenya,M,300,lender,Services,1,41
+568,Ecuador,F,475,partner,Services,0,121
+569,Dominican Republic,F,400,partner,Clothing,0,171
+570,Kenya,F,1200,partner,Health,0,146
+571,Kenya,F,300,lender,Agriculture,1,118
+572,Kenya,F,150,lender,Services,1,81
+573,Kenya,M,1200,lender,Retail,1,169
+574,Ecuador,F,675,lender,Food,1,84
+575,Kenya,F,150,partner,Food,0,112
+576,Ecuador,M,600,partner,Manufacturing,0,193
+577,Dominican Republic,F,150,partner,Clothing,1,77
+578,Dominican Republic,F,300,partner,Food,0,164
+579,Ecuador,M,1200,partner,Retail,0,161
+580,Ecuador,M,1050,partner,Retail,0,182
+581,Ecuador,M,375,partner,Retail,0,325
+582,Ecuador,F,1125,lender,Food,1,133
+583,Ecuador,M,675,lender,Agriculture,0,765
+584,Kenya,M,250,lender,Services,1,297
+585,Kenya,F,600,lender,Food,1,174
+586,Ecuador,F,700,partner,Retail,0,176
+587,Ecuador,F,675,lender,Retail,1,193
+588,Dominican Republic,F,300,partner,Services,0,139
+589,Kenya,F,250,partner,Clothing,0,35
+590,Ecuador,F,700,lender,Retail,1,143
+591,Ecuador,F,950,lender,Clothing,1,140
+592,Kenya,M,1475,lender,Food,0,152
+593,Dominican Republic,F,375,partner,Services,0,211
+594,Kenya,F,600,partner,Food,0,131
+595,Dominican Republic,F,375,partner,Food,0,138
+596,Dominican Republic,F,3275,partner,Services,0,179
+597,Kenya,F,750,partner,Agriculture,0,183
+598,Dominican Republic,F,1150,partner,Retail,1,190
+599,Kenya,F,300,lender,Arts,1,196
+600,Ecuador,M,850,lender,Food,1,232
+601,Kenya,F,150,lender,Food,1,125
+602,Dominican Republic,F,200,partner,Clothing,0,109
+603,Kenya,F,300,partner,Retail,0,133
+604,Dominican Republic,F,1725,partner,Food,0,151
+605,Kenya,F,375,lender,Food,1,145
+606,Kenya,M,150,lender,Food,1,171
+607,Kenya,M,800,lender,Agriculture,1,130
+608,Kenya,M,1200,lender,Retail,1,184
+609,Kenya,F,600,lender,Food,1,152
+610,Kenya,F,1200,lender,Clothing,1,177
+611,Kenya,F,725,partner,Services,1,352
+612,Ecuador,F,1200,lender,Agriculture,0,196
+613,Ecuador,F,950,lender,Retail,1,224
+614,Kenya,M,400,lender,Retail,1,141
+615,Kenya,F,600,partner,Agriculture,0,93
+616,Kenya,M,800,lender,Retail,1,151
+617,Ecuador,M,700,partner,Manufacturing,0,508
+618,Ecuador,F,475,partner,Clothing,0,130
+619,Kenya,F,200,lender,Food,1,50
+620,Dominican Republic,F,250,partner,Retail,0,101
+621,Ecuador,F,525,partner,Retail,0,257
+622,Ecuador,F,375,partner,Clothing,0,176
+623,Kenya,M,225,partner,Services,0,30
+624,Dominican Republic,F,325,partner,Clothing,0,122
+625,Kenya,F,150,partner,Food,0,125
+626,Dominican Republic,F,1275,partner,Retail,0,199
+627,Kenya,F,750,lender,Agriculture,1,165
+628,Kenya,F,600,lender,Agriculture,1,88
+629,Kenya,F,450,lender,Food,1,143
+630,Ecuador,M,525,lender,Food,1,141
+631,Kenya,F,1000,lender,Clothing,1,307
+632,Kenya,F,600,lender,Agriculture,1,126
+633,Ecuador,F,700,lender,Retail,1,178
+634,Ecuador,F,275,partner,Services,0,141
+635,Dominican Republic,F,875,partner,Clothing,0,141
+636,Ecuador,F,550,lender,Food,1,234
+637,Ecuador,F,700,lender,Retail,1,109
+638,Kenya,M,1000,lender,Food,1,152
+639,Ecuador,F,550,partner,Services,0,384
+640,Kenya,F,150,lender,Agriculture,1,159
+641,Kenya,F,900,partner,Agriculture,0,172
+642,Dominican Republic,F,775,partner,Food,0,131
+643,Dominican Republic,F,275,partner,Food,0,209
+644,Dominican Republic,M,3625,lender,Health,0,279
+645,Kenya,F,400,partner,Retail,0,191
+646,Kenya,F,350,lender,Services,1,193
+647,Kenya,M,1200,partner,Health,0,158
+648,Dominican Republic,F,300,partner,Food,0,92
+649,Ecuador,F,875,partner,Retail,0,123
+650,Dominican Republic,M,800,partner,Retail,0,221
+651,Dominican Republic,F,475,partner,Retail,0,97
+652,Dominican Republic,F,325,partner,Services,0,138
+653,Ecuador,F,275,partner,Clothing,0,156
+654,Kenya,F,225,lender,Services,1,229
+655,Ecuador,F,925,lender,Retail,0,119
+656,Ecuador,M,375,partner,Food,0,409
+657,Dominican Republic,F,1925,lender,Clothing,0,161
+658,Dominican Republic,F,750,partner,Services,0,295
+659,Dominican Republic,F,1425,partner,Clothing,0,119
+660,Dominican Republic,F,450,partner,Food,1,88
+661,Ecuador,F,1200,partner,Retail,0,209
+662,Kenya,F,900,lender,Services,1,126
+663,Kenya,F,275,partner,Agriculture,0,93
+664,Kenya,F,700,partner,Food,0,176
+665,Kenya,F,500,partner,Services,0,156
+666,Kenya,F,150,lender,Agriculture,1,119
+667,Dominican Republic,F,1475,lender,Clothing,1,262
+668,Kenya,M,2000,lender,Services,1,274
+669,Kenya,M,150,partner,Construction,0,301
+670,Kenya,F,300,lender,Agriculture,1,96
+671,Ecuador,M,650,lender,Manufacturing,1,166
+672,Ecuador,M,275,partner,Food,0,180
+673,Kenya,F,500,lender,Food,1,203
+674,Dominican Republic,F,375,partner,Clothing,0,142
+675,Ecuador,F,1200,lender,Clothing,1,212
+676,Kenya,F,150,lender,Food,1,105
+677,Ecuador,F,475,partner,Services,0,124
+678,Ecuador,F,825,lender,Services,1,172
+679,Ecuador,F,950,lender,Agriculture,0,140
+680,Ecuador,M,825,lender,Manufacturing,1,236
+681,Kenya,F,1200,lender,Clothing,1,188
+682,Kenya,M,450,lender,Services,1,36
+683,Dominican Republic,F,725,partner,Clothing,0,223
+684,Dominican Republic,F,875,partner,Food,0,257
+685,Kenya,F,600,lender,Services,1,132
+686,Dominican Republic,F,325,partner,Retail,0,108
+687,Kenya,F,300,lender,Agriculture,1,268
+688,Kenya,F,600,lender,Agriculture,1,148
+689,Kenya,F,150,lender,Food,1,134
+690,Kenya,F,550,lender,Agriculture,1,114
+691,Ecuador,F,475,partner,Food,0,214
+692,Dominican Republic,F,275,partner,Services,1,124
+693,Kenya,F,300,lender,Agriculture,1,158
+694,Ecuador,F,500,partner,Retail,0,191
+695,Kenya,F,450,lender,Housing,1,136
+696,Dominican Republic,F,250,partner,Clothing,0,101
+697,Kenya,F,450,partner,Retail,0,105
+698,Kenya,F,450,lender,Arts,1,101
+699,Dominican Republic,F,825,partner,Services,1,166
+700,Kenya,F,750,lender,Agriculture,1,150
+701,Ecuador,F,625,partner,Retail,0,147
+702,Kenya,F,300,lender,Agriculture,1,83
+703,Kenya,F,200,partner,Clothing,0,120
+704,Kenya,F,600,lender,Food,1,253
+705,Kenya,M,400,lender,Retail,1,145
+706,Dominican Republic,F,300,partner,Clothing,0,129
+707,Kenya,F,300,lender,Food,1,112
+708,Dominican Republic,F,1775,partner,Food,1,154
+709,Dominican Republic,F,325,partner,Clothing,0,143
+710,Ecuador,F,275,partner,Arts,0,237
+711,Dominican Republic,F,1275,lender,Clothing,0,143
+712,Kenya,F,600,lender,Agriculture,1,118
+713,Kenya,M,1200,lender,Food,1,367
+714,Kenya,F,450,lender,Retail,1,113
+715,Kenya,F,450,lender,Agriculture,1,157
+716,Dominican Republic,F,1550,partner,Food,0,234
+717,Kenya,M,1200,lender,Agriculture,1,332
+718,Kenya,F,300,partner,Agriculture,0,58
+719,Kenya,F,300,lender,Agriculture,1,195
+720,Ecuador,F,1200,lender,Retail,1,239
+721,Dominican Republic,F,3550,partner,Food,0,191
+722,Dominican Republic,F,1375,partner,Services,0,150
+723,Ecuador,F,1200,lender,Food,1,209
+724,Kenya,F,600,partner,Retail,0,106
+725,Ecuador,F,500,partner,Food,0,150
+726,Ecuador,M,500,lender,Agriculture,0,776
+727,Kenya,F,300,lender,Agriculture,1,124
+728,Kenya,F,125,lender,Agriculture,1,123
+729,Kenya,F,500,lender,Clothing,1,164
+730,Kenya,M,300,partner,Services,0,214
+731,Dominican Republic,F,675,partner,Clothing,0,195
+732,Dominican Republic,F,1075,lender,Health,0,253
+733,Ecuador,M,825,lender,Manufacturing,1,160
+734,Ecuador,F,675,partner,Retail,0,114
+735,Dominican Republic,F,350,partner,Clothing,1,80
+736,Dominican Republic,F,450,partner,Clothing,1,92
+737,Dominican Republic,F,225,partner,Retail,0,110
+738,Kenya,F,50,partner,Clothing,0,65
+739,Kenya,M,400,lender,Food,1,35
+740,Kenya,F,150,lender,Agriculture,1,107
+741,Kenya,F,400,lender,Food,1,171
+742,Ecuador,M,1200,partner,Retail,0,137
+743,Dominican Republic,F,1250,lender,Clothing,0,129
+744,Dominican Republic,F,750,partner,Retail,0,141
+745,Dominican Republic,F,225,partner,Clothing,0,67
+746,Dominican Republic,F,1300,partner,Food,0,207
+747,Kenya,F,450,lender,Agriculture,1,240
+748,Dominican Republic,F,1250,lender,Retail,0,136
+749,Kenya,F,225,lender,Agriculture,1,138
+750,Ecuador,F,425,partner,Construction,0,181
+751,Kenya,M,1200,lender,Services,1,195
+752,Dominican Republic,F,450,partner,Retail,0,133
+753,Dominican Republic,F,1600,partner,Retail,0,169
+754,Kenya,M,4275,lender,Retail,0,179
+755,Ecuador,F,950,lender,Food,1,165
+756,Dominican Republic,F,350,partner,Food,1,85
+757,Dominican Republic,F,300,partner,Retail,1,172
+758,Kenya,F,500,lender,Clothing,1,208
+759,Kenya,F,600,lender,Agriculture,1,155
+760,Dominican Republic,F,150,partner,Retail,1,108
+761,Ecuador,M,500,partner,Retail,0,162
+762,Ecuador,F,650,lender,Food,1,137
+763,Kenya,F,250,partner,Food,0,160
+764,Dominican Republic,F,200,partner,Clothing,1,124
+765,Dominican Republic,F,1100,partner,Food,0,83
+766,Kenya,F,600,lender,Agriculture,1,78
+767,Kenya,F,1000,lender,Retail,1,214
+768,Kenya,F,300,lender,Clothing,1,177
+769,Kenya,M,150,partner,Transportation,0,85
+770,Ecuador,F,875,partner,Food,0,152
+771,Ecuador,M,950,lender,Agriculture,1,1058
+772,Dominican Republic,F,1025,lender,Retail,0,184
+773,Ecuador,M,425,partner,Food,0,197
+774,Ecuador,F,1075,partner,Retail,0,117
+775,Kenya,F,300,lender,Services,1,156
+776,Kenya,F,1200,lender,Agriculture,1,167
+777,Ecuador,F,500,partner,Retail,0,155
+778,Kenya,M,450,lender,Retail,1,232
+779,Kenya,F,150,lender,Food,1,103
+780,Dominican Republic,F,4700,partner,Clothing,0,193
+781,Ecuador,F,825,partner,Agriculture,0,123
+782,Kenya,F,750,partner,Retail,0,125
+783,Kenya,M,150,lender,Food,1,251
+784,Dominican Republic,M,2700,partner,Food,0,180
+785,Kenya,F,75,lender,Food,1,120
+786,Kenya,F,700,partner,Services,1,265
+787,Dominican Republic,F,350,partner,Food,1,121
+788,Kenya,F,1000,lender,Food,1,149
+789,Dominican Republic,F,725,lender,Retail,0,156
+790,Kenya,F,75,lender,Agriculture,1,125
+791,Kenya,F,150,lender,Agriculture,1,143
+792,Ecuador,F,375,partner,Food,0,165
+793,Ecuador,F,1200,lender,Food,1,182
+794,Ecuador,M,675,lender,Agriculture,0,776
+795,Dominican Republic,F,300,partner,Food,0,267
+796,Kenya,F,450,lender,Clothing,1,79
+797,Kenya,F,150,partner,Retail,0,314
+798,Kenya,F,1200,lender,Food,1,251
+799,Ecuador,M,1050,partner,Food,0,187
+800,Kenya,M,1600,lender,Food,1,286
+801,Kenya,M,450,partner,Food,0,119
+802,Dominican Republic,F,900,lender,Retail,0,155
+803,Dominican Republic,F,850,lender,Retail,0,109
+804,Kenya,F,275,lender,Services,1,39
+805,Kenya,M,175,lender,Retail,1,51
+806,Kenya,M,400,lender,Transportation,1,140
+807,Kenya,F,150,partner,Clothing,0,77
+808,Dominican Republic,F,1425,lender,Retail,0,189
+809,Ecuador,M,1000,partner,Food,0,145
+810,Ecuador,F,675,lender,Food,1,153
+811,Dominican Republic,F,300,partner,Services,0,143
+812,Ecuador,F,275,partner,Food,0,276
+813,Kenya,M,1200,lender,Agriculture,1,235
+814,Kenya,F,300,lender,Agriculture,1,231
+815,Kenya,F,1000,lender,Retail,1,170
+816,Ecuador,M,1200,partner,Retail,0,190
+817,Kenya,F,2000,lender,Agriculture,1,293
+818,Ecuador,M,1075,lender,Retail,1,210
+819,Kenya,F,150,lender,Clothing,1,133
+820,Ecuador,M,1200,lender,Services,1,222
+821,Dominican Republic,F,500,partner,Food,0,118
+822,Ecuador,F,1125,lender,Food,1,165
+823,Kenya,M,400,lender,Retail,1,163
+824,Ecuador,F,375,partner,Clothing,0,271
+825,Kenya,F,50,lender,Retail,1,285
+826,Ecuador,F,400,partner,Food,0,170
+827,Kenya,F,900,lender,Food,1,150
+828,Dominican Republic,F,275,partner,Retail,0,183
+829,Kenya,F,1000,lender,Clothing,1,224
+830,Kenya,F,700,lender,Agriculture,1,262
+831,Dominican Republic,F,1050,lender,Food,1,201
+832,Dominican Republic,F,250,partner,Clothing,0,116
+833,Ecuador,M,300,partner,Manufacturing,0,117
+834,Ecuador,F,500,lender,Retail,1,133
+835,Ecuador,F,950,lender,Food,1,108
+836,Ecuador,M,1200,partner,Food,0,161
+837,Ecuador,F,275,partner,Retail,0,436
+838,Dominican Republic,F,350,partner,Clothing,1,98
+839,Dominican Republic,F,450,partner,Arts,0,102
+840,Kenya,M,775,partner,Services,0,261
+841,Ecuador,F,475,partner,Food,0,217
+842,Dominican Republic,F,1625,partner,Transportation,0,136
+843,Kenya,F,450,lender,Agriculture,1,203
+844,Kenya,F,300,lender,Retail,1,195
+845,Dominican Republic,F,150,partner,Food,0,137
+846,Kenya,F,225,partner,Food,0,109
+847,Dominican Republic,F,1625,partner,Clothing,0,250
+848,Dominican Republic,F,1500,partner,Clothing,1,235
+849,Kenya,F,150,partner,Food,0,201
+850,Ecuador,F,375,partner,Retail,0,125
+851,Ecuador,M,300,partner,Food,0,162
+852,Ecuador,F,1075,lender,Food,0,134
+853,Dominican Republic,F,3525,partner,Clothing,0,206
+854,Kenya,F,650,lender,Clothing,1,193
+855,Dominican Republic,F,225,partner,Clothing,0,95
+856,Kenya,M,1200,lender,Agriculture,1,196
+857,Dominican Republic,F,800,partner,Food,0,189
+858,Dominican Republic,F,1300,lender,Food,0,218
+859,Ecuador,M,950,lender,Services,1,242
+860,Kenya,M,700,lender,Food,1,137
+861,Kenya,F,325,lender,Services,1,158
+862,Ecuador,F,375,partner,Food,0,146
+863,Kenya,F,250,partner,Clothing,0,35
+864,Kenya,M,2350,lender,Construction,0,168
+865,Ecuador,M,1200,lender,Agriculture,0,1040
+866,Kenya,F,150,lender,Arts,1,76
+867,Dominican Republic,F,150,partner,Clothing,1,94
+868,Kenya,F,350,lender,Food,1,40
+869,Kenya,M,825,partner,Food,0,243
+870,Kenya,F,1800,lender,Clothing,1,155
+871,Kenya,M,250,partner,Arts,0,36
+872,Kenya,F,75,partner,Food,0,101
+873,Dominican Republic,F,300,partner,Clothing,1,109
+874,Kenya,F,150,lender,Agriculture,1,116
+875,Kenya,F,450,lender,Agriculture,1,134
+876,Kenya,M,450,lender,Construction,1,229
+877,Ecuador,F,400,partner,Retail,0,151
+878,Ecuador,M,1075,lender,Food,1,212
+879,Ecuador,M,375,partner,Agriculture,0,204
+880,Kenya,F,300,lender,Agriculture,1,125
+881,Kenya,F,900,lender,Food,1,304
+882,Ecuador,M,1050,lender,Retail,1,121
+883,Ecuador,F,375,partner,Food,0,186
+884,Ecuador,M,1200,lender,Agriculture,0,790
+885,Dominican Republic,F,1500,partner,Clothing,0,186
+886,Kenya,F,700,lender,Food,1,155
+887,Dominican Republic,F,350,partner,Food,0,156
+888,Kenya,F,150,partner,Retail,0,138
+889,Kenya,F,600,partner,Clothing,0,83
+890,Kenya,F,450,lender,Agriculture,1,126
+891,Dominican Republic,F,1575,partner,Clothing,0,142
+892,Kenya,F,150,lender,Agriculture,1,98
+893,Kenya,F,500,partner,Services,0,136
+894,Kenya,F,300,partner,Retail,0,128
+895,Kenya,F,900,lender,Agriculture,1,138
+896,Kenya,F,500,partner,Services,0,84
+897,Kenya,M,200,lender,Services,1,51
+898,Ecuador,M,375,partner,Health,0,243
+899,Dominican Republic,F,1350,lender,Clothing,0,167
+900,Kenya,M,500,lender,Agriculture,1,149
+901,Kenya,M,800,lender,Retail,1,267
+902,Ecuador,M,475,partner,Food,0,194
+903,Kenya,M,1200,lender,Retail,1,161
+904,Kenya,F,125,partner,Agriculture,0,141
+905,Kenya,F,150,lender,Agriculture,1,125
+906,Ecuador,M,1200,lender,Agriculture,0,744
+907,Ecuador,F,900,partner,Food,0,253
+908,Ecuador,M,1075,lender,Food,1,122
+909,Dominican Republic,F,150,partner,Food,0,159
+910,Kenya,F,600,lender,Agriculture,1,187
+911,Ecuador,M,475,partner,Retail,0,104
+912,Kenya,F,175,lender,Food,1,54
+913,Kenya,F,75,lender,Agriculture,1,122
+914,Dominican Republic,F,300,partner,Food,0,143
+915,Ecuador,M,475,partner,Services,0,214
+916,Ecuador,M,375,partner,Services,0,266
+917,Dominican Republic,F,1125,partner,Retail,0,178
+918,Ecuador,M,1200,lender,Agriculture,1,116
+919,Dominican Republic,F,175,partner,Retail,1,104
+920,Kenya,F,600,lender,Agriculture,1,89
+921,Ecuador,M,700,lender,Food,1,128
+922,Dominican Republic,F,625,partner,Retail,0,180
+923,Ecuador,F,675,partner,Clothing,0,224
+924,Ecuador,M,475,partner,Clothing,0,124
+925,Ecuador,M,1200,lender,Agriculture,0,750
+926,Kenya,F,600,partner,Agriculture,0,241
+927,Kenya,F,300,partner,Housing,0,139
+928,Dominican Republic,F,925,lender,Clothing,0,152
+929,Dominican Republic,F,1175,partner,Clothing,1,180
+930,Ecuador,M,650,partner,Food,0,158
+931,Kenya,F,300,lender,Agriculture,1,120
+932,Dominican Republic,F,375,partner,Clothing,0,158
+933,Kenya,F,1100,lender,Food,1,157
+934,Kenya,M,75,partner,Manufacturing,0,104
+935,Kenya,F,1050,lender,Agriculture,1,222
+936,Kenya,F,900,lender,Agriculture,1,125
+937,Dominican Republic,F,925,lender,Clothing,1,136
+938,Kenya,F,750,lender,Food,1,159
+939,Dominican Republic,F,900,partner,Food,0,151
+940,Dominican Republic,F,525,partner,Services,1,148
+941,Kenya,F,1200,partner,Retail,0,229
+942,Dominican Republic,F,1175,partner,Retail,0,163
+943,Dominican Republic,M,4775,partner,Clothing,0,181
+944,Kenya,F,675,partner,Clothing,0,152
+945,Kenya,F,75,partner,Food,0,101
+946,Dominican Republic,F,725,partner,Clothing,0,327
+947,Kenya,M,700,lender,Services,1,140
+948,Dominican Republic,F,2675,partner,Clothing,0,227
+949,Ecuador,F,1200,lender,Clothing,1,189
+950,Dominican Republic,F,600,partner,Food,1,108
+951,Kenya,M,150,partner,Retail,0,90
+952,Kenya,M,700,lender,Retail,1,190
+953,Dominican Republic,F,475,partner,Food,0,131
+954,Kenya,F,225,lender,Agriculture,1,232
+955,Dominican Republic,F,625,lender,Food,0,108
+956,Kenya,F,1800,lender,Construction,1,211
+957,Ecuador,M,650,lender,Food,1,192
+958,Kenya,F,1200,lender,Agriculture,1,190
+959,Ecuador,F,825,lender,Food,1,125
+960,Ecuador,M,375,partner,Clothing,0,193
+961,Dominican Republic,F,2275,lender,Retail,0,204
+962,Ecuador,F,625,partner,Food,0,129
+963,Kenya,M,600,lender,Retail,1,138
+964,Ecuador,M,550,lender,Food,1,154
+965,Kenya,M,1050,lender,Food,1,263
+966,Kenya,F,450,lender,Agriculture,1,158
+967,Dominican Republic,F,2425,partner,Food,0,172
+968,Kenya,F,800,partner,Arts,1,355
+969,Dominican Republic,F,375,partner,Food,0,189
+970,Kenya,F,275,partner,Services,0,62
+971,Dominican Republic,F,300,partner,Clothing,1,123
+972,Ecuador,F,1200,lender,Food,1,134
+973,Dominican Republic,F,750,partner,Clothing,0,227
+974,Kenya,F,150,lender,Arts,1,72
+975,Ecuador,M,825,lender,Manufacturing,1,265
+976,Ecuador,F,1075,lender,Food,1,121
+977,Kenya,F,300,lender,Agriculture,1,111
+978,Ecuador,M,400,lender,Food,1,121
+979,Ecuador,F,1050,lender,Food,1,126
+980,Kenya,F,1200,lender,Food,1,189
+981,Dominican Republic,F,1175,partner,Arts,0,102
+982,Ecuador,F,925,lender,Food,1,102
+983,Ecuador,F,850,lender,Food,0,156
+984,Dominican Republic,F,600,partner,Food,1,113
+985,Dominican Republic,F,450,partner,Clothing,0,151
+986,Ecuador,F,300,partner,Services,0,134
+987,Kenya,F,625,lender,Arts,1,142
+988,Ecuador,M,1150,lender,Services,1,119
+989,Dominican Republic,F,125,partner,Retail,1,79
+990,Kenya,F,450,partner,Housing,0,139
+991,Ecuador,M,600,partner,Food,0,215
+992,Kenya,F,175,lender,Food,1,197
+993,Dominican Republic,F,575,partner,Clothing,0,137
+994,Kenya,F,150,lender,Clothing,1,159
+995,Ecuador,M,925,lender,Agriculture,0,814
+996,Ecuador,F,475,partner,Retail,0,134
+997,Dominican Republic,F,775,partner,Food,0,163
+998,Kenya,F,350,lender,Food,1,206
+999,Ecuador,M,675,lender,Retail,1,121
+1000,Dominican Republic,F,1025,partner,Services,0,261
+1001,Dominican Republic,F,375,partner,Food,1,121
+1002,Kenya,F,750,lender,Retail,1,97
+1003,Kenya,F,1200,lender,Services,1,131
+1004,Ecuador,F,1075,lender,Services,1,222
+1005,Kenya,F,400,lender,Services,1,143
+1006,Dominican Republic,F,225,partner,Retail,1,134
+1007,Ecuador,M,1200,partner,Retail,0,190
+1008,Kenya,M,125,partner,Clothing,0,124
+1009,Kenya,F,400,lender,Clothing,1,35
+1010,Kenya,F,500,lender,Retail,1,179
+1011,Kenya,M,200,lender,Services,1,300
+1012,Dominican Republic,F,400,partner,Food,1,125
+1013,Kenya,M,800,lender,Manufacturing,1,151
+1014,Ecuador,M,950,lender,Agriculture,0,1033
+1015,Dominican Republic,F,1850,lender,Food,0,240
+1016,Kenya,F,275,partner,Food,0,91
+1017,Ecuador,F,525,lender,Retail,1,179
+1018,Ecuador,F,250,partner,Retail,0,146
+1019,Kenya,F,1900,lender,Agriculture,1,198
+1020,Kenya,F,450,lender,Food,1,37
+1021,Kenya,F,300,partner,Services,0,202
+1022,Kenya,F,100,partner,Food,0,102
+1023,Kenya,M,500,lender,Agriculture,1,140
+1024,Ecuador,M,375,partner,Retail,0,181
+1025,Kenya,M,825,lender,Manufacturing,1,178
+1026,Dominican Republic,F,325,partner,Food,0,152
+1027,Ecuador,M,700,lender,Food,1,129
+1028,Dominican Republic,F,1475,partner,Clothing,1,173
+1029,Kenya,M,700,lender,Clothing,1,119
+1030,Kenya,M,700,partner,Health,0,242
+1031,Kenya,M,125,partner,Services,0,135
+1032,Ecuador,F,400,partner,Food,0,184
+1033,Dominican Republic,F,375,partner,Food,0,131
+1034,Kenya,M,400,partner,Food,1,270
+1035,Ecuador,F,450,lender,Food,1,158
+1036,Ecuador,M,550,lender,Food,0,165
+1037,Kenya,F,600,lender,Retail,1,120
+1038,Kenya,M,2650,lender,Food,0,104
+1039,Dominican Republic,F,3700,partner,Clothing,0,173
+1040,Dominican Republic,F,400,partner,Clothing,1,120
+1041,Kenya,F,300,lender,Agriculture,1,188
+1042,Ecuador,M,1050,partner,Food,0,185
+1043,Ecuador,F,1100,partner,Retail,0,348
+1044,Kenya,F,150,lender,Retail,1,125
+1045,Kenya,F,800,lender,Agriculture,1,156
+1046,Kenya,F,300,lender,Agriculture,1,152
+1047,Ecuador,F,275,partner,Retail,0,174
+1048,Kenya,F,75,lender,Food,1,176
+1049,Kenya,F,450,lender,Retail,1,156
+1050,Kenya,M,175,partner,Clothing,1,348
+1051,Dominican Republic,F,250,partner,Clothing,0,98
+1052,Dominican Republic,F,1900,partner,Clothing,0,270
+1053,Dominican Republic,F,2350,lender,Retail,0,169
+1054,Dominican Republic,F,475,partner,Retail,0,67
+1055,Kenya,F,2000,partner,Health,0,79
+1056,Dominican Republic,F,250,partner,Food,1,110
+1057,Kenya,F,1200,lender,Housing,1,124
+1058,Dominican Republic,F,225,partner,Retail,1,127
+1059,Ecuador,M,975,lender,Services,1,245
+1060,Ecuador,M,475,partner,Food,0,127
+1061,Dominican Republic,F,2000,lender,Food,0,174
+1062,Ecuador,F,700,lender,Food,1,242
+1063,Ecuador,F,1200,lender,Retail,1,182
+1064,Dominican Republic,F,1125,lender,Food,0,208
+1065,Kenya,F,500,partner,Services,0,185
+1066,Dominican Republic,F,600,partner,Retail,0,181
+1067,Dominican Republic,F,625,partner,Retail,0,143
+1068,Kenya,F,150,lender,Agriculture,1,136
+1069,Dominican Republic,F,300,partner,Food,1,105
+1070,Kenya,F,100,lender,Food,1,199
+1071,Ecuador,F,500,partner,Retail,0,70
+1072,Kenya,M,1200,lender,Agriculture,1,171
+1073,Dominican Republic,F,375,partner,Wholesale,0,202
+1074,Ecuador,F,400,partner,Clothing,0,178
+1075,Dominican Republic,F,375,partner,Clothing,1,133
+1076,Kenya,F,300,partner,Agriculture,0,253
+1077,Kenya,M,1200,partner,Manufacturing,0,197
+1078,Kenya,M,1200,lender,Clothing,1,185
+1079,Kenya,F,600,lender,Food,1,246
+1080,Ecuador,F,825,lender,Retail,1,184
+1081,Ecuador,F,1200,partner,Retail,0,197
+1082,Kenya,F,450,partner,Transportation,0,100
+1083,Ecuador,F,275,partner,Agriculture,0,233
+1084,Kenya,F,500,lender,Food,1,213
+1085,Kenya,M,150,partner,Construction,0,114
+1086,Kenya,F,400,lender,Food,1,35
+1087,Ecuador,F,1200,partner,Food,0,162
+1088,Ecuador,F,600,partner,Services,0,169
+1089,Dominican Republic,F,400,partner,Clothing,1,80
+1090,Kenya,F,600,lender,Food,1,161
+1091,Kenya,M,1000,lender,Retail,1,202
+1092,Ecuador,M,600,partner,Manufacturing,0,251
+1093,Dominican Republic,F,1600,partner,Food,1,227
+1094,Dominican Republic,F,300,partner,Services,0,120
+1095,Dominican Republic,F,1450,partner,Clothing,1,201
+1096,Dominican Republic,F,200,partner,Retail,0,123
+1097,Kenya,F,275,partner,Food,0,72
+1098,Kenya,F,1000,lender,Food,1,225
+1099,Dominican Republic,F,1500,lender,Food,0,180
+1100,Dominican Republic,F,1000,partner,Clothing,0,155
+1101,Dominican Republic,F,650,lender,Clothing,0,209
+1102,Ecuador,F,525,lender,Food,1,194
+1103,Kenya,M,1200,lender,Retail,1,164
+1104,Dominican Republic,F,1200,partner,Services,0,67
+1105,Dominican Republic,F,150,partner,Food,1,103
+1106,Dominican Republic,F,375,partner,Clothing,0,130
+1107,Kenya,M,500,lender,Services,1,151
+1108,Kenya,F,750,partner,Agriculture,0,160
+1109,Kenya,F,700,lender,Retail,1,188
+1110,Ecuador,F,1100,partner,Retail,0,169
+1111,Ecuador,F,1075,lender,Retail,1,67
+1112,Ecuador,F,675,lender,Retail,1,100
+1113,Dominican Republic,F,325,partner,Food,0,162
+1114,Ecuador,F,600,partner,Food,0,146
+1115,Kenya,F,225,partner,Retail,0,122
+1116,Ecuador,F,600,partner,Retail,0,217
+1117,Kenya,F,1000,lender,Agriculture,1,170
+1118,Ecuador,M,675,lender,Food,1,110
+1119,Kenya,F,225,partner,Food,0,115
+1120,Dominican Republic,F,750,partner,Food,0,247
+1121,Kenya,F,650,lender,Services,1,295
+1122,Kenya,F,1000,lender,Services,1,174
+1123,Kenya,F,475,partner,Services,0,298
+1124,Dominican Republic,F,150,partner,Retail,1,112
+1125,Ecuador,F,1175,partner,Services,0,157
+1126,Kenya,M,200,partner,Clothing,0,38
+1127,Kenya,F,75,lender,Retail,1,143
+1128,Kenya,F,700,lender,Agriculture,1,235
+1129,Kenya,M,800,lender,Agriculture,1,255
+1130,Dominican Republic,F,1225,lender,Clothing,1,172
+1131,Kenya,M,350,lender,Services,1,36
+1132,Dominican Republic,F,300,partner,Clothing,0,111
+1133,Kenya,F,450,partner,Arts,0,67
+1134,Ecuador,F,375,partner,Services,0,188
+1135,Dominican Republic,F,600,partner,Food,0,163
+1136,Dominican Republic,F,200,partner,Retail,0,119
+1137,Ecuador,M,525,partner,Manufacturing,0,213
+1138,Kenya,M,1000,lender,Agriculture,1,165
+1139,Ecuador,F,850,lender,Clothing,1,95
+1140,Kenya,M,675,partner,Construction,0,168
+1141,Kenya,F,150,lender,Agriculture,1,129
+1142,Dominican Republic,F,1200,partner,Food,0,101
+1143,Dominican Republic,F,350,partner,Food,1,109
+1144,Kenya,M,400,lender,Clothing,1,39
+1145,Dominican Republic,F,1200,partner,Agriculture,0,200
+1146,Kenya,F,150,lender,Agriculture,1,130
+1147,Ecuador,F,375,partner,Food,0,120
+1148,Ecuador,M,950,partner,Retail,0,118
+1149,Kenya,F,900,lender,Food,1,216
+1150,Ecuador,F,525,lender,Services,0,172
+1151,Ecuador,F,1075,lender,Clothing,1,265
+1152,Kenya,F,450,lender,Agriculture,1,111
+1153,Dominican Republic,F,300,partner,Food,0,126
+1154,Ecuador,M,700,lender,Retail,1,115
+1155,Kenya,M,750,partner,Services,0,352
+1156,Ecuador,M,550,lender,Agriculture,1,1054
+1157,Kenya,F,900,lender,Food,1,129
+1158,Dominican Republic,F,500,partner,Food,0,136
+1159,Ecuador,M,400,partner,Food,0,103
+1160,Kenya,F,1000,lender,Clothing,1,153
+1161,Kenya,F,750,partner,Services,0,262
+1162,Kenya,F,850,lender,Agriculture,1,242
+1163,Kenya,M,800,lender,Agriculture,1,130
+1164,Dominican Republic,F,325,partner,Food,0,114
+1165,Ecuador,M,675,lender,Clothing,1,240
+1166,Ecuador,F,250,partner,Food,0,186
+1167,Kenya,M,300,lender,Services,1,34
+1168,Dominican Republic,F,475,partner,Food,0,124
+1169,Dominican Republic,F,750,partner,Arts,0,214
+1170,Kenya,F,800,partner,Clothing,0,101
+1171,Dominican Republic,F,450,partner,Food,0,102
+1172,Ecuador,F,400,lender,Food,1,120
+1173,Kenya,F,450,lender,Retail,1,186
+1174,Ecuador,F,950,lender,Food,1,121
+1175,Kenya,F,1050,partner,Retail,0,156
+1176,Dominican Republic,F,2750,partner,Services,0,123
+1177,Kenya,F,450,lender,Food,1,154
+1178,Kenya,F,900,lender,Services,1,165
+1179,Kenya,F,600,lender,Agriculture,1,110
+1180,Ecuador,M,800,partner,Manufacturing,0,195
+1181,Kenya,F,750,lender,Food,1,223
+1182,Kenya,F,1150,partner,Services,1,280
+1183,Dominican Republic,F,275,partner,Services,1,122
+1184,Dominican Republic,F,975,lender,Clothing,0,158
+1185,Kenya,F,725,lender,Services,1,204
+1186,Dominican Republic,F,175,partner,Clothing,1,86
+1187,Kenya,F,150,lender,Services,1,118
+1188,Dominican Republic,F,3675,partner,Retail,0,288
+1189,Dominican Republic,F,375,partner,Retail,1,140
+1190,Dominican Republic,F,600,partner,Clothing,0,121
+1191,Kenya,M,700,lender,Food,1,221
+1192,Ecuador,F,600,partner,Services,0,127
+1193,Dominican Republic,F,300,partner,Clothing,0,117
+1194,Dominican Republic,F,400,partner,Retail,0,91
+1195,Dominican Republic,F,1200,lender,Food,0,194
+1196,Ecuador,F,475,partner,Retail,0,304
+1197,Ecuador,F,400,lender,Food,1,114
+1198,Dominican Republic,F,1600,partner,Clothing,0,245
+1199,Ecuador,F,275,partner,Retail,0,164
+1200,Dominican Republic,F,1450,partner,Retail,0,170
+1201,Dominican Republic,F,1450,partner,Food,0,247
+1202,Ecuador,M,650,partner,Food,0,241
+1203,Dominican Republic,M,1750,lender,Retail,0,207
+1204,Ecuador,M,1200,lender,Agriculture,0,769
+1205,Kenya,M,150,lender,Manufacturing,1,187
+1206,Ecuador,F,725,partner,Services,0,184
+1207,Kenya,M,200,partner,Clothing,0,38
+1208,Dominican Republic,F,475,partner,Wholesale,0,88
+1209,Kenya,M,1075,partner,Food,1,343
+1210,Dominican Republic,F,1300,partner,Retail,1,231
+1211,Kenya,F,1500,lender,Retail,1,276
+1212,Kenya,F,200,lender,Arts,1,51
+1213,Kenya,M,150,partner,Arts,0,93
+1214,Kenya,F,1200,partner,Services,0,118
+1215,Ecuador,M,1075,lender,Retail,1,143
+1216,Kenya,F,100,lender,Retail,1,314
+1217,Dominican Republic,F,450,partner,Food,1,145
+1218,Kenya,F,75,lender,Agriculture,1,83
+1219,Kenya,F,75,lender,Agriculture,0,147
+1220,Ecuador,M,1200,lender,Retail,1,175
+1221,Kenya,F,200,lender,Services,1,250
+1222,Ecuador,M,675,lender,Retail,1,97
+1223,Kenya,F,1000,partner,Food,0,115
+1224,Ecuador,F,950,lender,Agriculture,0,147
+1225,Ecuador,M,600,partner,Retail,0,227
+1226,Dominican Republic,M,2000,partner,Food,0,147
+1227,Kenya,M,1000,lender,Services,1,232
+1228,Kenya,M,175,lender,Wholesale,1,142
+1229,Dominican Republic,F,5000,partner,Food,0,187
+1230,Kenya,F,800,lender,Agriculture,1,201
+1231,Dominican Republic,M,3825,partner,Food,0,208
+1232,Ecuador,M,800,partner,Services,0,126
+1233,Kenya,F,1050,lender,Housing,1,276
+1234,Dominican Republic,F,300,partner,Services,1,102
+1235,Ecuador,F,300,lender,Services,1,124
+1236,Dominican Republic,F,1000,partner,Food,0,253
+1237,Kenya,M,650,lender,Retail,1,199
+1238,Ecuador,F,625,partner,Services,0,221
+1239,Dominican Republic,F,900,lender,Clothing,0,233
+1240,Kenya,F,400,lender,Services,1,38
+1241,Ecuador,F,400,lender,Clothing,1,140
+1242,Ecuador,F,850,partner,Manufacturing,0,197
+1243,Kenya,F,900,lender,Housing,1,137
+1244,Kenya,F,75,lender,Agriculture,1,95
+1245,Kenya,F,75,partner,Food,0,108
+1246,Dominican Republic,F,1700,partner,Clothing,0,128
+1247,Ecuador,M,375,partner,Food,0,242
+1248,Kenya,F,400,lender,Food,1,160
+1249,Ecuador,F,1200,lender,Food,1,133
+1250,Dominican Republic,F,800,partner,Clothing,1,207
+1251,Kenya,F,400,lender,Food,1,37
+1252,Kenya,F,450,lender,Clothing,1,37
+1253,Dominican Republic,F,350,partner,Retail,1,119
+1254,Ecuador,M,525,partner,Food,0,225
+1255,Dominican Republic,F,375,partner,Food,0,117
+1256,Ecuador,M,850,lender,Food,1,164
+1257,Ecuador,F,300,lender,Food,1,153
+1258,Dominican Republic,F,1575,partner,Clothing,1,241
+1259,Kenya,F,450,lender,Food,1,167
+1260,Kenya,M,275,partner,Retail,0,141
+1261,Ecuador,F,800,lender,Retail,0,100
+1262,Kenya,F,250,lender,Food,1,266
+1263,Ecuador,F,1200,lender,Clothing,1,123
+1264,Dominican Republic,F,750,partner,Retail,0,352
+1265,Dominican Republic,F,375,partner,Food,0,129
+1266,Ecuador,F,375,partner,Food,0,158
+1267,Dominican Republic,F,300,partner,Services,1,113
+1268,Dominican Republic,F,600,partner,Clothing,0,117
+1269,Ecuador,M,400,partner,Food,0,143
+1270,Ecuador,F,1050,lender,Retail,1,164
+1271,Dominican Republic,F,1650,partner,Food,0,230
+1272,Dominican Republic,F,2325,partner,Food,0,153
+1273,Ecuador,F,800,partner,Education,0,217
+1274,Dominican Republic,F,3675,partner,Services,0,355
+1275,Ecuador,F,900,lender,Food,0,230
+1276,Ecuador,M,475,partner,Retail,0,242
+1277,Dominican Republic,F,350,partner,Clothing,0,262
+1278,Dominican Republic,F,300,partner,Services,1,127
+1279,Kenya,F,300,partner,Services,0,124
+1280,Kenya,F,300,lender,Agriculture,1,152
+1281,Kenya,M,3450,lender,Food,0,274
+1282,Ecuador,F,475,partner,Food,0,176
+1283,Ecuador,M,650,partner,Food,0,208
+1284,Ecuador,F,1200,lender,Retail,1,141
+1285,Dominican Republic,F,1200,partner,Food,0,242
+1286,Kenya,M,350,lender,Services,1,37
+1287,Kenya,M,600,lender,Retail,1,175
+1288,Dominican Republic,F,2550,partner,Services,0,275
+1289,Kenya,F,600,partner,Services,0,164
+1290,Dominican Republic,F,150,partner,Clothing,0,79
+1291,Dominican Republic,F,300,partner,Retail,0,125
+1292,Ecuador,M,1200,lender,Agriculture,1,1029
+1293,Kenya,F,300,lender,Clothing,1,126
+1294,Dominican Republic,F,725,lender,Services,1,187
+1295,Kenya,M,400,lender,Agriculture,1,341
+1296,Ecuador,F,600,partner,Food,0,185
+1297,Ecuador,F,1175,partner,Retail,0,372
+1298,Dominican Republic,F,425,partner,Services,1,144
+1299,Kenya,F,200,partner,Services,0,36
+1300,Dominican Republic,F,375,partner,Food,0,78
+1301,Kenya,F,400,lender,Food,1,37
+1302,Kenya,M,150,partner,Construction,0,78
+1303,Kenya,F,300,lender,Food,1,186
+1304,Dominican Republic,F,2400,partner,Clothing,0,180
+1305,Kenya,F,300,partner,Services,0,136
+1306,Kenya,F,125,lender,Arts,1,55
+1307,Ecuador,F,550,lender,Retail,1,118
+1308,Kenya,F,150,lender,Agriculture,1,124
+1309,Kenya,M,800,lender,Agriculture,1,140
+1310,Ecuador,F,500,partner,Retail,0,126
+1311,Ecuador,M,550,lender,Agriculture,0,123
+1312,Dominican Republic,F,300,partner,Retail,1,141
+1313,Kenya,M,1100,lender,Agriculture,1,118
+1314,Dominican Republic,F,300,partner,Retail,0,115
+1315,Ecuador,F,950,lender,Retail,1,89
+1316,Kenya,F,625,partner,Services,0,170
+1317,Kenya,F,450,partner,Agriculture,0,170
+1318,Kenya,F,50,partner,Clothing,0,98
+1319,Ecuador,F,1075,lender,Food,1,232
+1320,Ecuador,M,950,lender,Retail,1,173
+1321,Kenya,F,150,lender,Agriculture,1,76
+1322,Kenya,F,150,partner,Food,0,91
+1323,Kenya,F,450,lender,Services,1,258
+1324,Kenya,F,150,lender,Agriculture,1,166
+1325,Kenya,M,200,partner,Arts,0,38
+1326,Ecuador,F,650,partner,Retail,0,184
+1327,Dominican Republic,F,425,partner,Services,1,117
+1328,Dominican Republic,F,775,partner,Food,0,111
+1329,Kenya,M,700,lender,Clothing,1,179
+1330,Kenya,F,675,lender,Clothing,1,185
+1331,Dominican Republic,F,1525,partner,Retail,0,228
+1332,Dominican Republic,F,250,partner,Food,0,135
+1333,Ecuador,F,700,lender,Clothing,1,116
+1334,Ecuador,F,475,partner,Services,0,172
+1335,Kenya,M,150,lender,Food,1,34
+1336,Kenya,F,500,lender,Food,1,203
+1337,Ecuador,F,1100,lender,Retail,1,155
+1338,Dominican Republic,F,450,partner,Clothing,0,104
+1339,Ecuador,M,1025,partner,Food,0,195
+1340,Kenya,F,250,partner,Clothing,1,397
+1341,Kenya,M,1000,lender,Food,1,215
+1342,Dominican Republic,F,400,partner,Food,0,167
+1343,Dominican Republic,F,1400,lender,Retail,0,350
+1344,Dominican Republic,F,600,partner,Services,0,135
+1345,Kenya,F,300,lender,Housing,1,180
+1346,Dominican Republic,F,200,partner,Clothing,1,98
+1347,Dominican Republic,F,300,partner,Clothing,1,108
+1348,Kenya,F,1200,lender,Agriculture,1,140
+1349,Kenya,F,600,lender,Agriculture,1,146
+1350,Dominican Republic,F,375,partner,Food,0,190
+1351,Dominican Republic,F,2900,lender,Clothing,0,259
+1352,Ecuador,M,800,lender,Manufacturing,1,248
+1353,Dominican Republic,F,4000,partner,Clothing,0,177
+1354,Ecuador,F,250,partner,Retail,0,205
+1355,Ecuador,F,250,partner,Food,0,177
+1356,Kenya,F,350,lender,Retail,1,190
+1357,Kenya,F,300,lender,Agriculture,1,251
+1358,Ecuador,F,600,partner,Food,0,143
+1359,Ecuador,F,1075,lender,Food,1,139
+1360,Dominican Republic,F,4100,lender,Retail,0,201
+1361,Kenya,M,300,partner,Arts,1,325
+1362,Kenya,F,75,lender,Retail,1,199
+1363,Ecuador,F,525,lender,Retail,1,120
+1364,Kenya,F,600,partner,Food,0,108
+1365,Ecuador,F,2650,partner,Agriculture,0,947
+1366,Dominican Republic,F,2000,partner,Clothing,0,177
+1367,Kenya,M,375,lender,Food,1,44
+1368,Kenya,M,75,partner,Food,0,99
+1369,Ecuador,M,825,lender,Agriculture,0,760
+1370,Ecuador,M,675,lender,Agriculture,0,765
+1371,Ecuador,F,650,partner,Food,0,219
+1372,Ecuador,F,850,lender,Retail,1,233
+1373,Kenya,M,400,lender,Retail,1,103
+1374,Kenya,F,225,partner,Food,0,127
+1375,Dominican Republic,F,875,partner,Services,0,68
+1376,Kenya,M,750,lender,Retail,1,226
+1377,Kenya,M,700,lender,Agriculture,1,105
+1378,Ecuador,F,450,partner,Clothing,0,184
+1379,Dominican Republic,F,150,partner,Clothing,1,112
+1380,Kenya,M,450,lender,Agriculture,1,217
+1381,Dominican Republic,F,375,partner,Agriculture,0,162
+1382,Ecuador,F,375,partner,Clothing,0,151
+1383,Dominican Republic,M,1575,lender,Food,0,82
+1384,Kenya,M,100,partner,Food,0,112
+1385,Dominican Republic,F,325,partner,Clothing,0,107
+1386,Kenya,F,300,lender,Arts,1,144
+1387,Ecuador,M,375,partner,Food,0,230
+1388,Ecuador,F,1075,lender,Retail,1,194
+1389,Ecuador,F,425,lender,Food,1,222
+1390,Dominican Republic,F,975,partner,Clothing,0,148
+1391,Dominican Republic,F,1200,partner,Retail,0,203
+1392,Dominican Republic,F,475,partner,Clothing,1,166
+1393,Kenya,M,225,lender,Food,1,203
+1394,Kenya,F,375,partner,Retail,0,101
+1395,Kenya,F,150,lender,Agriculture,1,131
+1396,Ecuador,F,3375,partner,Agriculture,0,431
+1397,Ecuador,M,1050,partner,Retail,0,114
+1398,Dominican Republic,F,600,partner,Retail,0,253
+1399,Kenya,F,1125,partner,Transportation,0,232
+1400,Kenya,F,200,lender,Food,1,103
+1401,Dominican Republic,F,300,partner,Food,0,110
+1402,Dominican Republic,F,750,partner,Wholesale,0,225
+1403,Kenya,M,350,lender,Food,1,47
+1404,Kenya,F,350,lender,Retail,1,158
+1405,Dominican Republic,F,800,lender,Clothing,0,150
+1406,Dominican Republic,F,2200,partner,Retail,0,187
+1407,Ecuador,F,700,lender,Retail,1,172
+1408,Dominican Republic,F,375,partner,Food,0,135
+1409,Dominican Republic,F,1050,partner,Clothing,0,150
+1410,Dominican Republic,F,225,partner,Food,0,108
+1411,Dominican Republic,F,1325,partner,Clothing,1,201
+1412,Dominican Republic,F,1075,lender,Retail,0,169
+1413,Kenya,F,150,lender,Food,1,93
+1414,Kenya,F,1200,partner,Clothing,0,140
+1415,Kenya,M,425,lender,Services,1,36
+1416,Dominican Republic,F,275,partner,Food,0,115
+1417,Dominican Republic,F,600,partner,Services,0,147
+1418,Dominican Republic,F,375,partner,Services,0,104
+1419,Ecuador,M,475,partner,Manufacturing,0,131
+1420,Kenya,F,300,lender,Services,1,110
+1421,Ecuador,F,650,lender,Retail,1,143
+1422,Kenya,F,150,lender,Food,1,160
+1423,Kenya,M,400,lender,Transportation,1,169
+1424,Ecuador,F,1200,lender,Services,1,95
+1425,Dominican Republic,F,2775,partner,Arts,0,303
+1426,Ecuador,F,650,partner,Retail,0,114
+1427,Kenya,F,175,lender,Food,1,56
+1428,Dominican Republic,F,1725,lender,Retail,0,158
+1429,Kenya,F,1000,lender,Food,1,234
+1430,Dominican Republic,F,2000,partner,Retail,0,229
+1431,Dominican Republic,F,825,partner,Clothing,0,174
+1432,Dominican Republic,F,350,partner,Services,0,270
+1433,Dominican Republic,F,200,partner,Retail,0,128
+1434,Kenya,F,600,lender,Retail,1,154
+1435,Dominican Republic,F,975,lender,Clothing,0,164
+1436,Kenya,F,500,partner,Food,0,173
+1437,Ecuador,F,375,partner,Retail,0,211
+1438,Dominican Republic,F,375,partner,Clothing,0,92
+1439,Ecuador,M,1200,lender,Agriculture,1,155
+1440,Dominican Republic,F,950,partner,Services,1,220
+1441,Kenya,F,300,lender,Food,1,108
+1442,Ecuador,M,425,lender,Food,1,155
+1443,Kenya,M,75,partner,Agriculture,0,129
+1444,Kenya,F,1200,lender,Agriculture,1,167
+1445,Kenya,M,1000,lender,Clothing,1,230
+1446,Dominican Republic,F,375,partner,Retail,0,234
+1447,Ecuador,F,300,lender,Clothing,1,155
+1448,Kenya,F,1000,partner,Construction,1,233
+1449,Kenya,F,250,partner,Retail,0,29
+1450,Kenya,F,600,lender,Food,1,187
+1451,Kenya,F,700,partner,Housing,0,147
+1452,Ecuador,F,375,partner,Food,0,167
+1453,Kenya,M,1200,partner,Agriculture,0,200
+1454,Kenya,M,400,lender,Construction,1,38
+1455,Dominican Republic,F,1000,partner,Services,0,301
+1456,Kenya,M,150,partner,Clothing,0,33
+1457,Ecuador,M,500,partner,Food,0,81
+1458,Kenya,F,150,lender,Agriculture,1,163
+1459,Kenya,F,225,partner,Agriculture,0,157
+1460,Kenya,F,1200,lender,Agriculture,1,139
+1461,Kenya,F,600,lender,Agriculture,1,162
+1462,Kenya,M,1000,lender,Food,1,187
+1463,Ecuador,F,600,partner,Food,0,400
+1464,Kenya,F,225,partner,Services,0,156
+1465,Ecuador,F,600,partner,Food,0,150
+1466,Dominican Republic,F,200,partner,Retail,0,92
+1467,Dominican Republic,F,4300,lender,Services,0,218
+1468,Dominican Republic,F,300,partner,Clothing,0,76
+1469,Dominican Republic,F,250,partner,Clothing,0,121
+1470,Dominican Republic,F,1625,partner,Food,0,304
+1471,Ecuador,M,825,lender,Agriculture,0,777
+1472,Ecuador,M,475,partner,Food,0,201
+1473,Kenya,M,175,lender,Retail,1,63
+1474,Ecuador,F,825,lender,Agriculture,0,1027
+1475,Kenya,F,150,partner,Agriculture,0,173
+1476,Dominican Republic,F,1325,partner,Clothing,0,193
+1477,Dominican Republic,F,300,partner,Food,0,149
+1478,Kenya,F,150,lender,Agriculture,1,194
+1479,Dominican Republic,F,1125,lender,Clothing,0,185
+1480,Ecuador,F,500,partner,Retail,0,150
+1481,Ecuador,F,1200,lender,Clothing,1,192
+1482,Dominican Republic,M,1350,lender,Food,0,188
+1483,Dominican Republic,F,750,partner,Clothing,1,109
+1484,Dominican Republic,F,1050,partner,Food,0,126
+1485,Kenya,F,600,lender,Services,1,151
+1486,Kenya,F,1500,lender,Construction,1,310
+1487,Dominican Republic,F,750,partner,Clothing,0,163
+1488,Kenya,F,300,lender,Food,1,111
+1489,Dominican Republic,F,800,partner,Food,0,184
+1490,Dominican Republic,F,625,partner,Retail,0,107
+1491,Ecuador,M,600,partner,Construction,0,222
+1492,Kenya,M,1200,lender,Services,1,218
+1493,Kenya,F,1150,partner,Services,1,304
+1494,Kenya,F,300,lender,Arts,1,130
+1495,Kenya,F,150,lender,Agriculture,1,172
+1496,Ecuador,M,575,lender,Food,1,214
+1497,Dominican Republic,F,100,partner,Food,0,83
+1498,Kenya,F,450,lender,Agriculture,1,131
+1499,Ecuador,F,400,partner,Retail,0,148
+1500,Ecuador,F,1200,lender,Retail,1,119
+1501,Dominican Republic,F,400,partner,Clothing,0,141
+1502,Kenya,M,1200,lender,Health,1,161
+1503,Dominican Republic,F,475,partner,Retail,0,125
+1504,Kenya,F,600,lender,Agriculture,1,162
+1505,Dominican Republic,F,1475,partner,Food,1,192
+1506,Kenya,F,900,lender,Food,1,170
+1507,Kenya,M,1150,lender,Food,1,306
+1508,Dominican Republic,F,425,partner,Food,1,111
+1509,Kenya,F,275,partner,Health,0,63
+1510,Kenya,F,150,partner,Food,0,117
+1511,Dominican Republic,F,300,partner,Agriculture,1,89
+1512,Kenya,F,650,lender,Clothing,1,222
+1513,Kenya,F,700,lender,Food,1,202
+1514,Ecuador,M,925,lender,Retail,1,177
+1515,Kenya,F,300,partner,Retail,0,204
+1516,Ecuador,M,1200,lender,Food,1,214
+1517,Kenya,F,650,lender,Food,1,166
+1518,Kenya,F,300,partner,Construction,0,178
+1519,Dominican Republic,F,1475,partner,Clothing,0,166
+1520,Kenya,F,800,partner,Clothing,0,81
+1521,Ecuador,M,475,partner,Food,0,165
+1522,Kenya,M,150,lender,Agriculture,1,256
+1523,Dominican Republic,F,175,partner,Services,0,117
+1524,Dominican Republic,F,750,partner,Retail,0,122
+1525,Kenya,F,125,lender,Food,1,258
+1526,Dominican Republic,F,1000,partner,Services,0,146
+1527,Kenya,F,1200,partner,Food,1,325
+1528,Ecuador,M,425,lender,Agriculture,0,1142
+1529,Kenya,F,150,partner,Services,0,402
+1530,Ecuador,F,675,lender,Food,1,150
+1531,Ecuador,M,525,lender,Food,1,184
+1532,Kenya,F,1150,partner,Arts,1,367
+1533,Ecuador,F,825,lender,Retail,1,119
+1534,Dominican Republic,F,375,partner,Clothing,0,101
+1535,Kenya,F,375,partner,Food,1,321
+1536,Kenya,M,300,lender,Retail,1,264
+1537,Kenya,F,75,lender,Agriculture,1,165
+1538,Kenya,F,150,lender,Food,1,167
+1539,Kenya,F,600,partner,Food,0,84
+1540,Kenya,F,400,lender,Food,1,37
+1541,Dominican Republic,F,450,partner,Food,0,103
+1542,Ecuador,M,925,partner,Retail,0,202
+1543,Ecuador,M,1200,lender,Agriculture,1,124
+1544,Kenya,F,375,lender,Agriculture,1,198
+1545,Dominican Republic,F,1350,partner,Clothing,0,156
+1546,Kenya,F,300,partner,Food,0,218
+1547,Kenya,F,1000,lender,Clothing,1,153
+1548,Ecuador,M,625,partner,Retail,0,151
+1549,Ecuador,M,300,lender,Manufacturing,1,119
+1550,Kenya,F,600,lender,Clothing,1,136
+1551,Dominican Republic,F,1650,partner,Clothing,1,222
+1552,Ecuador,M,525,partner,Clothing,0,200
+1553,Kenya,M,1200,lender,Retail,1,152
+1554,Kenya,M,200,partner,Retail,0,41
+1555,Kenya,F,600,partner,Food,0,118
+1556,Dominican Republic,F,150,partner,Food,0,115
+1557,Ecuador,M,625,partner,Food,0,167
+1558,Ecuador,M,375,partner,Food,0,179
+1559,Kenya,F,300,partner,Services,0,111
+1560,Dominican Republic,F,750,lender,Services,0,156
+1561,Dominican Republic,F,250,partner,Services,1,75
+1562,Kenya,M,1200,lender,Retail,1,146
+1563,Kenya,F,200,lender,Agriculture,1,172
+1564,Kenya,F,150,partner,Retail,0,74
+1565,Ecuador,M,375,partner,Food,0,184
+1566,Kenya,F,750,partner,Retail,0,291
+1567,Dominican Republic,F,800,lender,Clothing,0,166
+1568,Ecuador,M,1200,lender,Agriculture,0,770
+1569,Ecuador,F,600,partner,Retail,0,387
+1570,Kenya,M,600,lender,Agriculture,1,150
+1571,Ecuador,F,1200,lender,Education,1,206
+1572,Ecuador,F,650,partner,Food,0,190
+1573,Dominican Republic,F,300,partner,Food,0,187
+1574,Kenya,M,200,lender,Retail,1,44
+1575,Ecuador,F,475,partner,Services,0,166
+1576,Dominican Republic,F,850,lender,Clothing,1,205
+1577,Kenya,F,150,partner,Retail,0,112
+1578,Dominican Republic,F,1075,partner,Clothing,0,179
+1579,Dominican Republic,F,4350,partner,Food,0,268
+1580,Kenya,F,900,lender,Food,1,189
+1581,Kenya,M,400,lender,Retail,1,182
+1582,Ecuador,F,950,lender,Agriculture,0,1054
+1583,Ecuador,M,1075,lender,Agriculture,0,1029
+1584,Dominican Republic,F,325,partner,Clothing,0,155
+1585,Dominican Republic,F,750,partner,Food,0,167
+1586,Dominican Republic,F,375,partner,Retail,0,177
+1587,Ecuador,F,950,lender,Retail,0,200
+1588,Kenya,M,225,lender,Food,1,311
+1589,Kenya,F,150,lender,Agriculture,1,83
+1590,Kenya,F,750,lender,Agriculture,1,183
+1591,Dominican Republic,F,500,partner,Services,0,104
+1592,Kenya,F,800,lender,Agriculture,1,192
+1593,Ecuador,F,1000,partner,Food,0,204
+1594,Kenya,F,1000,lender,Food,1,175
+1595,Kenya,F,700,lender,Retail,1,169
+1596,Kenya,F,750,lender,Agriculture,1,134
+1597,Kenya,F,300,lender,Arts,1,127
+1598,Kenya,F,1200,lender,Agriculture,1,177
+1599,Kenya,F,450,partner,Retail,0,150
+1600,Kenya,F,450,lender,Retail,1,105
+1601,Dominican Republic,F,300,partner,Retail,1,118
+1602,Kenya,F,450,lender,Retail,1,161
+1603,Kenya,F,400,lender,Retail,1,43
+1604,Dominican Republic,F,250,partner,Health,1,83
+1605,Ecuador,M,675,lender,Agriculture,1,1018
+1606,Kenya,M,275,lender,Food,1,133
+1607,Kenya,F,1200,partner,Health,0,151
+1608,Ecuador,F,1000,partner,Food,0,267
+1609,Ecuador,M,950,lender,Retail,1,242
+1610,Kenya,F,275,lender,Food,1,126
+1611,Dominican Republic,F,250,partner,Clothing,0,219
+1612,Dominican Republic,F,300,partner,Clothing,1,114
+1613,Kenya,F,1100,partner,Retail,0,277
+1614,Kenya,F,450,lender,Arts,1,161
+1615,Kenya,F,600,lender,Agriculture,1,141
+1616,Kenya,F,150,lender,Clothing,1,121
+1617,Dominican Republic,F,1425,partner,Retail,0,210
+1618,Dominican Republic,M,1200,partner,Food,0,203
+1619,Dominican Republic,F,1000,partner,Clothing,0,191
+1620,Kenya,F,750,lender,Food,1,132
+1621,Kenya,F,1200,lender,Construction,1,132
+1622,Kenya,F,150,lender,Agriculture,1,81
+1623,Kenya,M,1800,lender,Food,1,322
+1624,Kenya,M,175,partner,Retail,0,59
+1625,Ecuador,F,525,lender,Retail,1,151
+1626,Dominican Republic,F,2450,partner,Food,0,177
+1627,Dominican Republic,F,350,partner,Retail,1,115
+1628,Ecuador,M,650,lender,Services,1,185
+1629,Kenya,F,350,partner,Food,0,246
+1630,Dominican Republic,F,1125,partner,Services,1,203
+1631,Ecuador,F,375,partner,Retail,0,110
+1632,Kenya,F,750,lender,Agriculture,1,310
+1633,Dominican Republic,F,625,lender,Clothing,0,77
+1634,Ecuador,F,375,partner,Retail,0,176
+1635,Ecuador,F,1200,lender,Food,1,225
+1636,Kenya,F,750,lender,Food,1,216
+1637,Kenya,F,325,lender,Agriculture,1,74
+1638,Kenya,M,200,lender,Retail,1,40
+1639,Kenya,M,1200,partner,Health,0,122
+1640,Ecuador,M,1200,lender,Manufacturing,1,218
+1641,Kenya,M,475,partner,Manufacturing,1,478
+1642,Kenya,M,75,partner,Manufacturing,0,419
+1643,Kenya,F,1200,lender,Retail,1,193
+1644,Kenya,F,150,partner,Food,0,216
+1645,Kenya,F,300,lender,Food,1,130
+1646,Dominican Republic,F,375,partner,Retail,0,142
+1647,Ecuador,M,600,partner,Agriculture,0,198
+1648,Ecuador,F,375,partner,Food,0,195
+1649,Ecuador,F,550,lender,Retail,0,91
+1650,Kenya,F,1000,lender,Food,1,134
+1651,Dominican Republic,F,1175,lender,Retail,0,152
+1652,Kenya,F,600,lender,Agriculture,1,139
+1653,Ecuador,M,1200,lender,Food,1,96
+1654,Ecuador,M,1200,lender,Food,1,124
+1655,Kenya,M,1200,lender,Services,1,284
+1656,Dominican Republic,F,1125,partner,Food,1,184
+1657,Kenya,F,150,lender,Agriculture,1,126
+1658,Kenya,F,100,lender,Arts,1,247
+1659,Ecuador,M,475,partner,Food,0,207
+1660,Dominican Republic,F,1775,partner,Food,0,249
+1661,Ecuador,M,950,lender,Food,1,155
+1662,Ecuador,F,850,lender,Construction,1,102
+1663,Kenya,F,750,lender,Services,1,137
+1664,Kenya,F,750,lender,Agriculture,1,190
+1665,Kenya,F,1000,lender,Retail,1,264
+1666,Kenya,F,1200,lender,Agriculture,1,144
+1667,Dominican Republic,F,300,partner,Food,0,146
+1668,Ecuador,F,375,partner,Retail,0,155
+1669,Dominican Republic,F,1450,partner,Food,0,266
+1670,Dominican Republic,F,1675,partner,Services,0,295
+1671,Dominican Republic,F,1750,partner,Retail,0,167
+1672,Dominican Republic,F,475,partner,Food,0,139
+1673,Ecuador,M,400,lender,Food,1,151
+1674,Ecuador,M,1075,lender,Agriculture,1,197
+1675,Kenya,F,650,lender,Food,1,168
+1676,Dominican Republic,F,975,partner,Clothing,0,216
+1677,Kenya,F,75,lender,Agriculture,1,135
+1678,Kenya,F,600,lender,Retail,1,128
+1679,Kenya,F,300,partner,Retail,0,73
+1680,Ecuador,M,550,lender,Agriculture,1,1034
+1681,Ecuador,F,475,partner,Food,0,231
+1682,Kenya,M,500,lender,Food,1,139
+1683,Dominican Republic,F,450,partner,Clothing,1,141
+1684,Ecuador,M,825,lender,Food,1,128
+1685,Kenya,F,150,lender,Food,1,176
+1686,Kenya,F,1200,lender,Agriculture,1,158
+1687,Dominican Republic,F,750,partner,Clothing,0,240
+1688,Dominican Republic,F,175,partner,Retail,1,102
+1689,Ecuador,F,550,lender,Agriculture,1,1027
+1690,Ecuador,F,525,partner,Food,0,191
+1691,Kenya,F,600,lender,Food,1,207
+1692,Kenya,M,275,partner,Manufacturing,0,155
+1693,Kenya,F,900,lender,Agriculture,1,103
+1694,Kenya,M,600,lender,Construction,1,416
+1695,Kenya,M,125,partner,Food,0,43
+1696,Ecuador,M,425,lender,Agriculture,0,1021
+1697,Dominican Republic,F,1900,partner,Clothing,0,201
+1698,Kenya,M,1175,partner,Construction,0,255
+1699,Kenya,F,650,lender,Clothing,1,193
+1700,Ecuador,M,825,lender,Retail,1,83
+1701,Kenya,M,400,lender,Clothing,1,163
+1702,Kenya,F,600,lender,Agriculture,1,151
+1703,Kenya,F,725,lender,Services,1,179
+1704,Dominican Republic,F,475,partner,Food,0,142
+1705,Kenya,M,750,lender,Clothing,1,175
+1706,Ecuador,M,600,partner,Retail,0,161
+1707,Dominican Republic,F,2525,partner,Transportation,0,171
+1708,Dominican Republic,F,5000,lender,Agriculture,0,179
+1709,Kenya,M,300,partner,Food,0,42
+1710,Kenya,M,2000,lender,Agriculture,1,329
+1711,Ecuador,F,550,lender,Retail,0,267
+1712,Ecuador,F,475,partner,Clothing,0,121
+1713,Kenya,F,300,lender,Agriculture,1,110
+1714,Dominican Republic,F,450,partner,Clothing,0,112
+1715,Kenya,M,1000,partner,Food,0,349
+1716,Kenya,F,700,lender,Retail,1,144
+1717,Dominican Republic,F,300,partner,Clothing,0,107
+1718,Kenya,M,550,lender,Manufacturing,1,154
+1719,Ecuador,M,825,lender,Clothing,0,905
+1720,Dominican Republic,F,900,partner,Retail,0,226
+1721,Dominican Republic,F,750,lender,Clothing,0,147
+1722,Dominican Republic,F,450,partner,Food,0,83
+1723,Dominican Republic,F,450,partner,Food,0,127
+1724,Ecuador,F,1050,lender,Retail,0,116
+1725,Ecuador,F,600,partner,Retail,0,337
+1726,Kenya,F,1075,partner,Services,0,239
+1727,Kenya,F,75,lender,Agriculture,1,120
+1728,Dominican Republic,F,500,partner,Retail,1,99
+1729,Dominican Republic,F,825,lender,Health,0,255
+1730,Ecuador,F,650,partner,Clothing,0,216
+1731,Kenya,M,1200,lender,Retail,1,227
+1732,Kenya,M,600,lender,Retail,1,167
+1733,Dominican Republic,F,1550,partner,Clothing,0,107
+1734,Ecuador,M,1200,partner,Food,0,159
+1735,Dominican Republic,F,1725,partner,Retail,1,207
+1736,Kenya,F,1500,lender,Services,1,222
+1737,Kenya,M,300,lender,Transportation,1,158
+1738,Ecuador,F,1200,partner,Services,0,235
+1739,Dominican Republic,F,375,partner,Services,0,141
+1740,Kenya,M,200,lender,Food,1,336
+1741,Kenya,F,150,partner,Agriculture,0,168
+1742,Dominican Republic,F,300,partner,Food,1,95
+1743,Ecuador,F,700,lender,Retail,0,116
+1744,Kenya,F,150,partner,Food,0,223
+1745,Ecuador,F,1200,lender,Services,1,97
+1746,Ecuador,F,950,lender,Retail,1,155
+1747,Kenya,F,150,lender,Agriculture,1,132
+1748,Kenya,F,800,partner,Agriculture,0,106
+1749,Kenya,F,200,partner,Food,0,42
+1750,Kenya,F,700,lender,Agriculture,1,132
+1751,Ecuador,F,600,partner,Food,0,405
+1752,Ecuador,F,950,lender,Retail,1,171
+1753,Ecuador,F,1200,lender,Retail,1,143
+1754,Dominican Republic,F,300,partner,Education,0,78
+1755,Ecuador,M,500,partner,Food,0,171
+1756,Kenya,F,650,lender,Food,1,129
+1757,Ecuador,M,1100,lender,Services,1,201
+1758,Ecuador,F,550,partner,Services,0,298
+1759,Dominican Republic,F,350,partner,Food,1,101
+1760,Kenya,F,150,lender,Agriculture,1,96
+1761,Dominican Republic,F,225,partner,Food,0,151
+1762,Kenya,F,300,partner,Clothing,0,61
+1763,Dominican Republic,F,375,partner,Food,0,83
+1764,Dominican Republic,F,300,partner,Clothing,1,123
+1765,Kenya,F,800,lender,Agriculture,1,189
+1766,Dominican Republic,F,200,partner,Food,1,145
+1767,Kenya,M,1150,lender,Agriculture,1,215
+1768,Dominican Republic,F,1050,lender,Services,1,202
+1769,Kenya,F,450,lender,Arts,1,207
+1770,Kenya,M,800,lender,Retail,1,192
+1771,Kenya,F,300,lender,Retail,1,141
+1772,Ecuador,F,275,partner,Clothing,0,212
+1773,Kenya,F,450,lender,Retail,1,186
+1774,Kenya,M,225,lender,Agriculture,1,68
+1775,Dominican Republic,F,750,partner,Food,0,266
+1776,Dominican Republic,F,400,partner,Retail,1,119
+1777,Kenya,M,800,lender,Retail,1,185
+1778,Ecuador,F,400,lender,Food,1,180
+1779,Kenya,F,200,partner,Food,0,37
+1780,Kenya,M,725,partner,Retail,1,217
+1781,Kenya,M,100,lender,Food,1,140
+1782,Dominican Republic,F,1125,partner,Food,1,256
+1783,Kenya,F,825,partner,Construction,1,203
+1784,Kenya,F,300,lender,Agriculture,1,251
+1785,Kenya,F,1000,lender,Construction,1,210
+1786,Dominican Republic,F,300,partner,Clothing,0,118
+1787,Kenya,M,250,lender,Retail,1,341
+1788,Ecuador,F,825,lender,Food,1,155
+1789,Kenya,M,975,lender,Food,1,286
+1790,Dominican Republic,F,5000,partner,Clothing,0,182
+1791,Kenya,F,450,lender,Arts,1,143
+1792,Ecuador,M,375,partner,Retail,0,139
+1793,Dominican Republic,F,1700,partner,Clothing,0,184
+1794,Kenya,F,450,lender,Arts,1,123
+1795,Kenya,F,75,lender,Retail,1,164
+1796,Kenya,F,150,lender,Food,1,121
+1797,Ecuador,M,825,lender,Food,0,1061
+1798,Dominican Republic,M,1050,lender,Food,0,97
+1799,Ecuador,F,950,lender,Retail,1,153
+1800,Kenya,F,300,partner,Agriculture,0,184
+1801,Kenya,F,300,partner,Retail,0,141
+1802,Ecuador,M,425,lender,Agriculture,0,1111
+1803,Dominican Republic,F,350,partner,Food,1,129
+1804,Dominican Republic,F,450,partner,Food,1,117
+1805,Kenya,F,125,lender,Agriculture,1,139
+1806,Kenya,F,325,lender,Arts,0,349
+1807,Dominican Republic,F,800,partner,Retail,0,190
+1808,Dominican Republic,F,975,partner,Clothing,0,105
+1809,Dominican Republic,F,2700,partner,Services,0,323
+1810,Kenya,F,850,lender,Clothing,1,134
+1811,Kenya,F,300,lender,Retail,1,136
+1812,Kenya,F,800,lender,Food,1,312
+1813,Dominican Republic,F,375,partner,Retail,0,94
+1814,Ecuador,F,525,lender,Food,0,111
+1815,Kenya,M,300,partner,Agriculture,0,65
+1816,Kenya,M,250,partner,Clothing,0,40
+1817,Dominican Republic,F,625,partner,Services,0,277
+1818,Dominican Republic,F,2800,partner,Food,0,137
+1819,Dominican Republic,F,300,partner,Food,0,95
+1820,Ecuador,M,475,partner,Food,0,139
+1821,Ecuador,F,650,partner,Food,0,197
+1822,Kenya,F,450,lender,Arts,1,142
+1823,Dominican Republic,F,1275,partner,Retail,1,160
+1824,Dominican Republic,F,250,partner,Clothing,0,84
+1825,Kenya,F,75,partner,Food,0,113
+1826,Kenya,F,675,lender,Food,1,235
+1827,Kenya,F,150,lender,Agriculture,1,81
+1828,Kenya,M,550,lender,Services,1,145
+1829,Ecuador,F,375,partner,Food,0,218
+1830,Kenya,M,800,lender,Food,1,130
+1831,Dominican Republic,F,1150,lender,Retail,0,199
+1832,Dominican Republic,F,975,partner,Education,1,262
+1833,Dominican Republic,F,1700,partner,Clothing,1,223
+1834,Kenya,F,400,partner,Food,0,51
+1835,Dominican Republic,F,250,partner,Retail,0,125
+1836,Ecuador,M,375,partner,Construction,0,187
+1837,Dominican Republic,F,900,lender,Retail,0,183
+1838,Ecuador,F,375,partner,Food,0,248
+1839,Dominican Republic,F,250,partner,Food,0,70
+1840,Kenya,M,1000,lender,Agriculture,1,182
+1841,Kenya,M,200,lender,Clothing,1,38
+1842,Dominican Republic,F,300,partner,Clothing,1,165
+1843,Ecuador,M,1200,lender,Food,1,131
+1844,Ecuador,M,1075,lender,Arts,1,185
+1845,Ecuador,F,1200,lender,Food,1,213
+1846,Kenya,F,800,lender,Arts,1,168
+1847,Kenya,F,300,lender,Retail,1,151
+1848,Kenya,M,275,lender,Transportation,1,50
+1849,Dominican Republic,F,375,partner,Services,0,142
+1850,Dominican Republic,F,350,partner,Food,1,100
+1851,Ecuador,F,375,partner,Retail,0,173
+1852,Dominican Republic,F,600,partner,Food,0,88
+1853,Kenya,F,400,lender,Services,1,132
+1854,Ecuador,F,600,partner,Clothing,0,161
+1855,Kenya,F,300,lender,Clothing,1,101
+1856,Kenya,M,325,lender,Food,1,262
+1857,Dominican Republic,F,1325,lender,Food,0,184
+1858,Dominican Republic,F,300,partner,Food,0,88
+1859,Kenya,F,450,lender,Services,1,189
+1860,Ecuador,M,925,lender,Agriculture,0,779
+1861,Kenya,F,1000,partner,Agriculture,1,261
+1862,Kenya,F,450,partner,Agriculture,0,119
+1863,Dominican Republic,F,450,partner,Retail,0,110
+1864,Kenya,F,150,lender,Agriculture,1,174
+1865,Dominican Republic,F,325,partner,Clothing,0,106
+1866,Kenya,F,400,lender,Clothing,1,278
+1867,Dominican Republic,F,450,partner,Clothing,0,120
+1868,Ecuador,M,475,partner,Services,0,196
+1869,Ecuador,M,1200,lender,Agriculture,0,765
+1870,Kenya,F,300,lender,Food,1,95
+1871,Kenya,F,750,lender,Clothing,1,172
+1872,Ecuador,M,1075,partner,Food,0,200
+1873,Dominican Republic,F,350,partner,Retail,1,116
+1874,Dominican Republic,F,375,partner,Wholesale,0,48
+1875,Dominican Republic,F,1425,partner,Clothing,0,189
+1876,Ecuador,F,675,lender,Retail,1,139
+1877,Kenya,M,150,lender,Retail,1,300
+1878,Dominican Republic,F,225,partner,Food,0,72
+1879,Kenya,F,150,lender,Retail,1,130
+1880,Dominican Republic,F,300,partner,Food,1,103
+1881,Ecuador,F,350,partner,Food,0,288
+1882,Ecuador,M,1200,lender,Food,1,190
+1883,Ecuador,M,1200,lender,Food,1,122
+1884,Kenya,F,1200,lender,Agriculture,1,248
+1885,Ecuador,F,1200,lender,Agriculture,0,740
+1886,Kenya,F,150,lender,Clothing,1,151
+1887,Kenya,M,850,lender,Retail,1,324
+1888,Dominican Republic,F,325,partner,Food,0,106
+1889,Kenya,M,800,lender,Retail,1,175
+1890,Kenya,F,300,lender,Agriculture,1,97
+1891,Dominican Republic,F,350,partner,Retail,1,135
+1892,Ecuador,F,500,partner,Food,0,238
+1893,Kenya,M,450,partner,Services,0,284
+1894,Kenya,F,725,lender,Arts,1,172
+1895,Dominican Republic,F,600,partner,Food,0,172
+1896,Kenya,F,900,lender,Agriculture,1,175
+1897,Dominican Republic,F,600,partner,Retail,0,103
+1898,Kenya,F,600,partner,Food,0,137
+1899,Dominican Republic,F,450,partner,Clothing,1,175
+1900,Dominican Republic,F,800,partner,Clothing,0,178
+1901,Dominican Republic,F,375,partner,Services,0,74
+1902,Kenya,F,900,lender,Retail,1,146
+1903,Ecuador,M,675,lender,Food,1,141
+1904,Kenya,F,1200,lender,Food,1,176
+1905,Dominican Republic,F,725,partner,Food,1,120
+1906,Kenya,F,2250,lender,Retail,0,229
+1907,Dominican Republic,F,300,partner,Services,0,175
+1908,Dominican Republic,F,1450,partner,Personal Use,0,230
+1909,Ecuador,F,325,lender,Agriculture,0,748
+1910,Kenya,F,600,partner,Food,0,186
+1911,Kenya,F,750,lender,Clothing,1,155
+1912,Ecuador,F,600,partner,Food,0,238
+1913,Kenya,F,300,lender,Food,1,142
+1914,Kenya,F,600,lender,Agriculture,1,149
+1915,Kenya,F,300,lender,Housing,1,114
+1916,Ecuador,M,375,partner,Food,0,125
+1917,Kenya,F,450,lender,Construction,1,248
+1918,Dominican Republic,F,225,partner,Food,0,216
+1919,Dominican Republic,F,875,lender,Food,0,188
+1920,Ecuador,F,650,lender,Food,1,166
+1921,Kenya,F,1500,lender,Services,1,238
+1922,Dominican Republic,F,250,partner,Food,1,93
+1923,Kenya,M,250,partner,Retail,0,43
+1924,Kenya,F,1000,lender,Clothing,1,96
+1925,Ecuador,F,475,partner,Food,0,150
+1926,Dominican Republic,F,175,partner,Clothing,1,117
+1927,Kenya,F,1200,lender,Food,1,146
+1928,Dominican Republic,F,1400,partner,Retail,1,211
+1929,Ecuador,M,550,lender,Agriculture,1,1002
+1930,Kenya,F,500,lender,Food,1,165
+1931,Dominican Republic,F,575,lender,Retail,1,217
+1932,Dominican Republic,F,1050,partner,Food,0,277
+1933,Kenya,F,600,lender,Agriculture,1,158
+1934,Kenya,M,150,partner,Retail,0,132
+1935,Kenya,F,1875,lender,Food,0,208
+1936,Kenya,F,650,lender,Food,1,157
+1937,Kenya,M,300,lender,Retail,1,99
+1938,Dominican Republic,F,2550,partner,Clothing,0,149
+1939,Kenya,M,650,lender,Clothing,1,161
+1940,Kenya,F,1200,lender,Agriculture,1,178
+1941,Dominican Republic,F,1250,lender,Retail,0,189
+1942,Ecuador,F,1050,lender,Food,1,126
+1943,Ecuador,F,1075,lender,Retail,1,121
+1944,Ecuador,F,700,partner,Food,0,170
+1945,Kenya,M,1000,lender,Agriculture,1,169
+1946,Dominican Republic,F,375,partner,Services,0,172
+1947,Dominican Republic,F,200,partner,Food,1,134
+1948,Dominican Republic,F,1450,partner,Food,0,291
+1949,Kenya,M,650,lender,Services,1,224
+1950,Kenya,F,550,partner,Services,0,294
+1951,Dominican Republic,F,750,partner,Clothing,0,227
+1952,Dominican Republic,F,975,lender,Retail,0,174
+1953,Ecuador,M,1075,lender,Retail,1,137
+1954,Dominican Republic,F,250,partner,Food,0,110
+1955,Dominican Republic,F,1075,lender,Clothing,0,83
+1956,Dominican Republic,F,450,partner,Retail,1,100
+1957,Kenya,F,875,partner,Services,1,269
+1958,Ecuador,F,500,partner,Food,0,144
+1959,Dominican Republic,F,750,lender,Food,0,158
+1960,Kenya,F,450,partner,Retail,0,103
+1961,Kenya,M,800,lender,Agriculture,1,130
+1962,Kenya,M,800,lender,Transportation,1,212
+1963,Dominican Republic,F,1100,partner,Food,1,227
+1964,Kenya,M,350,partner,Retail,0,346
+1965,Ecuador,F,375,partner,Food,0,214
+1966,Kenya,M,4600,lender,Services,0,211
+1967,Kenya,M,75,partner,Food,0,194
+1968,Dominican Republic,F,450,partner,Clothing,0,126
+1969,Dominican Republic,F,1325,partner,Clothing,1,242
+1970,Kenya,F,400,lender,Food,1,32
+1971,Ecuador,M,475,partner,Retail,0,209
+1972,Ecuador,M,475,partner,Food,0,267
+1973,Kenya,F,625,lender,Agriculture,1,176
+1974,Dominican Republic,F,250,partner,Food,0,117
+1975,Kenya,F,375,lender,Agriculture,1,99
+1976,Ecuador,F,700,lender,Services,1,153
+1977,Kenya,F,1000,lender,Services,1,146
+1978,Kenya,F,300,lender,Food,1,121
+1979,Kenya,F,150,partner,Health,0,156
+1980,Kenya,F,150,lender,Agriculture,1,217
+1981,Kenya,F,450,lender,Agriculture,1,161
+1982,Kenya,M,300,partner,Services,0,113
+1983,Dominican Republic,F,900,partner,Clothing,0,121
+1984,Kenya,F,75,lender,Agriculture,1,144
+1985,Ecuador,F,400,partner,Food,0,220
+1986,Dominican Republic,F,1350,partner,Clothing,1,206
+1987,Kenya,F,900,lender,Clothing,1,155
+1988,Dominican Republic,M,700,partner,Clothing,0,137
+1989,Ecuador,F,475,partner,Retail,0,147
+1990,Kenya,F,750,lender,Retail,1,180
+1991,Kenya,F,150,lender,Agriculture,1,154
+1992,Kenya,F,700,lender,Retail,1,221
+1993,Dominican Republic,F,350,partner,Food,1,130
+1994,Kenya,F,300,lender,Food,1,152
+1995,Dominican Republic,F,450,partner,Food,0,126
+1996,Ecuador,F,250,partner,Clothing,0,162
+1997,Kenya,F,825,lender,Food,1,172
+1998,Dominican Republic,F,300,partner,Food,1,133
+1999,Kenya,F,450,lender,Agriculture,0,171
+2000,Kenya,F,300,lender,Agriculture,1,156
